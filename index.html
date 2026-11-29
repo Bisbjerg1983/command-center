@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F6F8">
+<title>Command Center</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div class="app">
+  <!-- CAPTURE -->
+  <section class="view" id="view-capture" data-view="capture">
+    <header class="top">
+      <div><span class="eyebrow">Command Center</span><h1>Capture</h1></div>
+      <button class="icon-btn" id="open-settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
+    </header>
+    <div class="content">
+      <div class="card note">
+        <label for="note">Idea or task</label>
+        <textarea id="note" rows="4" placeholder="Type, or tap the mic and speak…"></textarea>
+        <div class="subject" id="subject-preview" aria-live="polite"></div>
+      </div>
+      <p class="msg" id="capture-msg" role="status"></p>
+
+      <div class="mic-wrap" id="mic-wrap" hidden>
+        <button class="mic" id="mic" aria-label="Tap to speak" aria-pressed="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1"/><path d="M12 18v4"/></svg>
+        </button>
+        <span class="mic-label" id="mic-label">Tap to speak</span>
+        <div class="seg" role="group" aria-label="Dictation language">
+          <button data-lang="en-GB">EN</button>
+          <button data-lang="da-DK">DA</button>
+        </div>
+      </div>
+
+      <div class="send-row">
+        <button class="primary" id="send-todo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Send as task
+        </button>
+        <button class="secondary" id="send-idea">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/></svg>Save as idea
+        </button>
+      </div>
+
+      <section>
+        <h2 class="label">Recent</h2>
+        <ul class="list" id="recent"></ul>
+      </section>
+    </div>
+  </section>
+
+  <!-- BIM -->
+  <section class="view" id="view-bim" data-view="bim" hidden>
+    <header class="top col">
+      <div><span class="eyebrow">Command Center</span><h1>BIM &amp; AI</h1></div>
+      <span class="chip info" data-updated></span>
+      <div class="filters" role="group" aria-label="Filter" id="bim-filters"></div>
+    </header>
+    <div class="content" id="bim-list"></div>
+  </section>
+
+  <!-- FOOTBALL -->
+  <section class="view" id="view-football" data-view="football" hidden>
+    <header class="top col">
+      <div><span class="eyebrow">Command Center</span><h1>Football</h1></div>
+      <div class="seg wide" role="group" aria-label="Team">
+        <button data-team="liverpool"><span class="dot lfc" aria-hidden="true"></span>Liverpool</button>
+        <button data-team="agf"><span class="dot agf" aria-hidden="true"></span>AGF</button>
+      </div>
+    </header>
+    <div class="content" id="football-body"></div>
+  </section>
+
+  <!-- THINK -->
+  <section class="view" id="view-think" data-view="think" hidden>
+    <header class="top col">
+      <div><span class="eyebrow">Command Center</span><h1>Think</h1></div>
+      <span class="chip info" data-updated></span>
+    </header>
+    <div class="content">
+      <div id="think-list"></div>
+      <section>
+        <h2 class="label">Saved</h2>
+        <ul class="list" id="favs"></ul>
+      </section>
+    </div>
+  </section>
+
+  <nav class="tabs" aria-label="Sections">
+    <button data-tab="capture"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Capture</button>
+    <button data-tab="bim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>BIM &amp; AI</button>
+    <button data-tab="football"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/></svg>Football</button>
+    <button data-tab="think"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21c3 0 7-1 7-8V5H3v8h4"/><path d="M14 21c3 0 7-1 7-8V5h-7v8h4"/></svg>Think</button>
+  </nav>
+</div>
+
+<dialog id="settings">
+  <form method="dialog" class="settings-form">
+    <h2>Settings</h2>
+    <label for="email">Work email (tasks are sent here)</label>
+    <input id="email" type="email" autocomplete="email" inputmode="email" placeholder="name@company.com" required>
+    <p class="hint">Stored only on this phone. Never uploaded.</p>
+    <div class="send-row">
+      <button class="secondary" value="cancel" formnovalidate>Cancel</button>
+      <button class="primary" value="save" id="save-settings">Save</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>

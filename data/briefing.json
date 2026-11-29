@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-11-29T10:47:00Z",
+  "bim": [
+    {
+      "category": "AI in BIM",
+      "title": "Nomic extends AI agents into CAD drafting and BIM",
+      "summary": "Nomic's agents now work inside Revit and AutoCAD, aiming to take over repetitive drafting and modelling steps. Worth watching for drawing production and model QA on site teams.",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/bim/",
+      "date": "2026-11-25"
+    },
+    {
+      "category": "AI in BIM",
+      "title": "Qonic puts AI agents inside the model",
+      "summary": "Qonic launched agents that operate directly in the BIM model to find, check, fix and create content. A direct pitch at model-checking work that today sits with coordinators.",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/bim/",
+      "date": "2026-11-05"
+    },
+    {
+      "category": "AI in BIM",
+      "title": "BIMvision AI Agent: ask IFC models questions in plain language",
+      "summary": "Presented at BIM World Munich, the plugin lets users query IFC models in natural language. Useful for site staff who need answers from the model without Navisworks skills.",
+      "source": "BIMvision",
+      "url": "https://bimvision.eu/meet-us-at-bim-world-munich-2026/",
+      "date": "2026-11-25"
+    },
+    {
+      "category": "Industry",
+      "title": "Buro Happold teams up with Motif",
+      "summary": "The partnership links AI-driven design with deterministic engineering computation — an attempt to keep AI output checkable, which matters for anything that reaches a contractor's model.",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/bim/",
+      "date": "2026-11-23"
+    },
+    {
+      "category": "Software",
+      "title": "Pliera: new BIM platform aims at Revit",
+      "summary": "Pliera uses rule-based building configurators and openly targets Revit's position. Early stage, but another sign the authoring-tool market is opening up.",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/bim/",
+      "date": "2026-11-18"
+    },
+    {
+      "category": "Software",
+      "title": "Gstarsoft shows CAD-to-BIM path and AI rendering at BIM World Munich",
+      "summary": "Gstarsoft presented a practical CAD-to-BIM workflow plus GstarRender, which generates design variations from text, sketches and reference images.",
+      "source": "PR Newswire",
+      "url": "https://www.prnewswire.com/news-releases/gstarsoft-prasentiert-auf-der-bim-world-munchen-2026-einen-praxisorientierten-weg-von-cad-zu-bim-302951340.html",
+      "date": "2026-11-24"
+    }
+  ],
+  "football": {
+    "liverpool": {
+      "last": { "opponent": "Club Brugge (A)", "score": "3–0 W", "competition": "Champions League", "date": "2026-11-25" },
+      "next": { "opponent": "Everton", "kickoff_utc": "2026-11-29T12:00:00Z", "competition": "Premier League", "venue": "Away" },
+      "news": [
+        {
+          "tag": "Preview",
+          "title": "Merseyside derby today at Hill Dickinson Stadium",
+          "summary": "Liverpool travel to Everton on the back of a 4–0 home win over Manchester United and 3–0 in Brugge.",
+          "source": "LFC Globe",
+          "url": "https://lfcglobe.co.uk/liverpool-fc-fixtures/",
+          "date": "2026-11-29"
+        },
+        {
+          "tag": "Injury",
+          "title": "Gakpo out with calf injury, Muñoz knee concern",
+          "summary": "Cody Gakpo is sidelined with a calf problem and Victor Muñoz picked up a knee issue against Club Brugge.",
+          "source": "FotMob",
+          "url": "https://www.fotmob.com/teams/8650/overview/liverpool",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    "agf": {
+      "last": { "opponent": "Lyngby (H)", "score": "2–1 W", "competition": "Superliga", "date": "2026-11-21" },
+      "next": { "opponent": "Randers FC (unconfirmed)", "kickoff_utc": "2026-12-05T15:00:00Z", "competition": "Superliga", "venue": "Home" },
+      "news": [
+        {
+          "tag": "Result",
+          "title": "AGF beat Lyngby and climb into the top six",
+          "summary": "Frederik Emmery and Jacob Andersen scored in the 2–1 home win — AGF's first time in the top six this season.",
+          "source": "Bold.dk",
+          "url": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/forste-gang-agf-slar-lyngby-og-kravler-op-i-top-6",
+          "date": "2026-11-21"
+        },
+        {
+          "tag": "Record",
+          "title": "Jesper Hansen equals Superliga appearance record",
+          "summary": "The goalkeeper tied the all-time Superliga appearance record in the Lyngby match.",
+          "source": "Clubnews",
+          "url": "https://clubnews.dk/agf",
+          "date": "2026-11-21"
+        }
+      ]
+    }
+  },
+  "think": [
+    {
+      "quote": "We suffer more often in imagination than in reality.",
+      "author": "Seneca",
+      "source_work": "Letters to Lucilius, 13",
+      "apply": "Before escalating a clash or a late subcontractor model, write down what is actually broken today versus what you fear might break. Escalate only the first list."
+    },
+    {
+      "quote": "Life can only be understood backwards; but it must be lived forwards.",
+      "author": "Søren Kierkegaard",
+      "source_work": "Journals, 1843",
+      "apply": "Make today's coordination call with the information you have — and log why in one line, so the decision makes sense at close-out."
+    },
+    {
+      "quote": "A journey of a thousand miles begins beneath one's feet.",
+      "author": "Laozi",
+      "source_work": "Tao Te Ching, 64",
+      "apply": "Don't plan an AI rollout for the whole BIM team. Pick one repetitive task this week and test one tool on it."
+    }
+  ]
+}
