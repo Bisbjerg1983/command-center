@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T10:47:00Z",
+  "generated_at": "2026-11-30T13:20:00Z",
   "bim": [
     {
       "category": "AI in BIM",
@@ -8,14 +8,6 @@
       "source": "AEC Magazine",
       "url": "https://aecmag.com/bim/",
       "date": "2026-11-25"
-    },
-    {
-      "category": "AI in BIM",
-      "title": "Qonic puts AI agents inside the model",
-      "summary": "Qonic launched agents that operate directly in the BIM model to find, check, fix and create content. A direct pitch at model-checking work that today sits with coordinators.",
-      "source": "AEC Magazine",
-      "url": "https://aecmag.com/bim/",
-      "date": "2026-11-05"
     },
     {
       "category": "AI in BIM",
@@ -52,16 +44,34 @@
   ],
   "football": {
     "liverpool": {
-      "last": { "opponent": "Club Brugge (A)", "score": "3–0 W", "competition": "Champions League", "date": "2026-11-25" },
-      "next": { "opponent": "Everton", "kickoff_utc": "2026-11-29T12:00:00Z", "competition": "Premier League", "venue": "Away" },
+      "last": {
+        "opponent": "Everton (A)",
+        "score": "1–1 D",
+        "competition": "Premier League",
+        "date": "2026-11-29"
+      },
+      "next": {
+        "opponent": "Sunderland",
+        "kickoff_utc": "2026-12-02T19:30:00Z",
+        "competition": "Premier League",
+        "venue": "Home"
+      },
       "news": [
         {
-          "tag": "Preview",
-          "title": "Merseyside derby today at Hill Dickinson Stadium",
-          "summary": "Liverpool travel to Everton on the back of a 4–0 home win over Manchester United and 3–0 in Brugge.",
-          "source": "LFC Globe",
-          "url": "https://lfcglobe.co.uk/liverpool-fc-fixtures/",
+          "tag": "Result",
+          "title": "Everton fight back for 1–1 in the Merseyside derby",
+          "summary": "Szoboszlai scored in the 5th minute, but a Frimpong own goal from a Dewsbury-Hall free kick levelled it. Liverpool stay fourth and missed the chance to go second.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
           "date": "2026-11-29"
+        },
+        {
+          "tag": "Preview",
+          "title": "Busy December: Sunderland, then Chelsea away on Saturday",
+          "summary": "Sunderland at Anfield on Wednesday (19:30 UK), then Chelsea away on 5 Dec (12:30 UK). Leeds, Tottenham, Hull and Aston Villa follow in December.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-liverpool-december",
+          "date": "2026-11-30"
         },
         {
           "tag": "Injury",
@@ -74,46 +84,56 @@
       ]
     },
     "agf": {
-      "last": { "opponent": "Lyngby (H)", "score": "2–1 W", "competition": "Superliga", "date": "2026-11-21" },
-      "next": { "opponent": "Randers FC (unconfirmed)", "kickoff_utc": "2026-12-05T15:00:00Z", "competition": "Superliga", "venue": "Home" },
+      "last": {
+        "opponent": "Silkeborg (A)",
+        "score": "3–0 W",
+        "competition": "Superliga",
+        "date": "2026-11-29"
+      },
+      "next": {
+        "opponent": "Randers FC (unconfirmed)",
+        "kickoff_utc": "2026-12-05T15:00:00Z",
+        "competition": "Superliga",
+        "venue": "Home"
+      },
       "news": [
         {
           "tag": "Result",
-          "title": "AGF beat Lyngby and climb into the top six",
-          "summary": "Frederik Emmery and Jacob Andersen scored in the 2–1 home win — AGF's first time in the top six this season.",
+          "title": "AGF win 3–0 in Silkeborg in Jesper Hansen's record match",
+          "summary": "Arnstad (pen), Tchamche and Gretarsson scored as AGF moved back into the top six, in the game that gave Hansen the outright Superliga appearance record. Match date not confirmed by a second source.",
           "source": "Bold.dk",
-          "url": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/forste-gang-agf-slar-lyngby-og-kravler-op-i-top-6",
-          "date": "2026-11-21"
+          "url": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/agf-sejrede-i-hansens-rekordkamp",
+          "date": "2026-11-29"
         },
         {
-          "tag": "Record",
-          "title": "Jesper Hansen equals Superliga appearance record",
-          "summary": "The goalkeeper tied the all-time Superliga appearance record in the Lyngby match.",
-          "source": "Clubnews",
-          "url": "https://clubnews.dk/agf",
-          "date": "2026-11-21"
+          "tag": "Result",
+          "title": "Earlier: 2–1 home win over Lyngby",
+          "summary": "Emmery and Jacob Andersen scored on 20 November to lift AGF into the top six for the first time this season.",
+          "source": "TV 2 Sport",
+          "url": "https://sport.tv2.dk/live/fodbold/2026-11-20-agf-vinder-og-spiller-sig-i-top-6",
+          "date": "2026-11-20"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "We suffer more often in imagination than in reality.",
-      "author": "Seneca",
-      "source_work": "Letters to Lucilius, 13",
-      "apply": "Before escalating a clash or a late subcontractor model, write down what is actually broken today versus what you fear might break. Escalate only the first list."
+      "quote": "Waste no more time arguing what a good man should be. Be one.",
+      "author": "Marcus Aurelius",
+      "source_work": "Meditations, 10.16",
+      "apply": "Stop refining the BIM execution plan wording in meetings. Pick one package this week and enforce the plan as written."
     },
     {
-      "quote": "Life can only be understood backwards; but it must be lived forwards.",
-      "author": "Søren Kierkegaard",
-      "source_work": "Journals, 1843",
-      "apply": "Make today's coordination call with the information you have — and log why in one line, so the decision makes sense at close-out."
+      "quote": "First say to yourself what you would be; and then do what you have to do.",
+      "author": "Epictetus",
+      "source_work": "Discourses, 3.23",
+      "apply": "Decide what kind of BIM lead you want to be seen as on this project, then check today's calendar against it."
     },
     {
-      "quote": "A journey of a thousand miles begins beneath one's feet.",
-      "author": "Laozi",
-      "source_work": "Tao Te Ching, 64",
-      "apply": "Don't plan an AI rollout for the whole BIM team. Pick one repetitive task this week and test one tool on it."
+      "quote": "There is surely nothing quite so useless as doing with great efficiency what should not be done at all.",
+      "author": "Peter Drucker",
+      "source_work": "Managing for Business Effectiveness, Harvard Business Review, 1963",
+      "apply": "Before automating a report with AI, ask who actually reads it. Kill it if nobody does."
     }
   ]
 }
