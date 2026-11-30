@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-11-30T13:20:00Z",
+  "generated_at": "2026-11-30T22:50:00Z",
   "bim": [
+    {
+      "category": "Industry",
+      "title": "Construction trusts AI to advise, not decide",
+      "summary": "A Construction AI Confidence Index finds strong support for AI compiling project information and advising, but confidence drops sharply when AI makes the final call. A useful framing when pitching AI tools to project leadership.",
+      "source": "Build in Digital",
+      "url": "https://buildindigital.com/construction-trusts-ai-to-advise-not-decide",
+      "date": "2026-11-30"
+    },
     {
       "category": "AI in BIM",
       "title": "Nomic extends AI agents into CAD drafting and BIM",
@@ -58,28 +66,28 @@
       },
       "news": [
         {
-          "tag": "Result",
-          "title": "Everton fight back for 1–1 in the Merseyside derby",
-          "summary": "Szoboszlai scored in the 5th minute, but a Frimpong own goal from a Dewsbury-Hall free kick levelled it. Liverpool stay fourth and missed the chance to go second.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
-          "date": "2026-11-29"
-        },
-        {
           "tag": "Preview",
-          "title": "Busy December: Sunderland, then Chelsea away on Saturday",
-          "summary": "Sunderland at Anfield on Wednesday (19:30 UK), then Chelsea away on 5 Dec (12:30 UK). Leeds, Tottenham, Hull and Aston Villa follow in December.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-liverpool-december",
+          "title": "Sunderland at Anfield on Wednesday — rotation expected",
+          "summary": "Iraola is expected to rotate after the derby draw. Sunderland are without the suspended Meunier and several injured players, including Xhaka and Ballard.",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/preview/liverpool-vs-sunderland-prediction-team-news-lineups_601744.html",
           "date": "2026-11-30"
         },
         {
           "tag": "Injury",
-          "title": "Gakpo out with calf injury, Muñoz knee concern",
-          "summary": "Cody Gakpo is sidelined with a calf problem and Victor Muñoz picked up a knee issue against Club Brugge.",
-          "source": "FotMob",
-          "url": "https://www.fotmob.com/teams/8650/overview/liverpool",
-          "date": "2026-11-26"
+          "title": "Ekitiké, Gakpo, Leoni and Bradley out; Gravenberch a doubt",
+          "summary": "Four players are ruled out for the Sunderland game and Ryan Gravenberch is touch and go.",
+          "source": "Football365",
+          "url": "https://www.football365.com/match-preview/liverpool-vs-sunderland-prediction-wirtz-to-star-against-depleted-black-cats",
+          "date": "2026-11-30"
+        },
+        {
+          "tag": "Result",
+          "title": "Everton fight back for 1–1 in the Merseyside derby",
+          "summary": "Szoboszlai scored early, but a Frimpong own goal levelled it. Liverpool stay fourth.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
+          "date": "2026-11-29"
         }
       ]
     },
@@ -91,12 +99,20 @@
         "date": "2026-11-29"
       },
       "next": {
-        "opponent": "Randers FC (unconfirmed)",
-        "kickoff_utc": "2026-12-05T15:00:00Z",
+        "opponent": "Randers FC",
+        "kickoff_utc": "2026-12-05T16:00:00Z",
         "competition": "Superliga",
         "venue": "Home"
       },
       "news": [
+        {
+          "tag": "Preview",
+          "title": "Randers at Ceres Park on Saturday",
+          "summary": "AGF host Randers FC on Saturday 5 December at 17:00 Danish time (TV3 Sport / Viaplay). Likely the last Superliga round before the winter break.",
+          "source": "TV 2 Sport",
+          "url": "https://sport.tv2.dk/fodbold/superliga/herrer/kamp/2026-12-05-agf-mod-randers-fc",
+          "date": "2026-11-30"
+        },
         {
           "tag": "Result",
           "title": "AGF win 3–0 in Silkeborg in Jesper Hansen's record match",
@@ -118,22 +134,22 @@
   },
   "think": [
     {
-      "quote": "Waste no more time arguing what a good man should be. Be one.",
+      "quote": "The impediment to action advances action. What stands in the way becomes the way.",
       "author": "Marcus Aurelius",
-      "source_work": "Meditations, 10.16",
-      "apply": "Stop refining the BIM execution plan wording in meetings. Pick one package this week and enforce the plan as written."
+      "source_work": "Meditations, 5.20",
+      "apply": "The subcontractor who keeps missing model drops is your best test case for a clearer deliverable spec. Fix the process with them first."
     },
     {
-      "quote": "First say to yourself what you would be; and then do what you have to do.",
-      "author": "Epictetus",
-      "source_work": "Discourses, 3.23",
-      "apply": "Decide what kind of BIM lead you want to be seen as on this project, then check today's calendar against it."
+      "quote": "Anxiety is the dizziness of freedom.",
+      "author": "Søren Kierkegaard",
+      "source_work": "The Concept of Anxiety, 1844",
+      "apply": "Too many AI tools to choose from? Narrow the choice on purpose: one problem, two candidates, one decision by Friday."
     },
     {
-      "quote": "There is surely nothing quite so useless as doing with great efficiency what should not be done at all.",
-      "author": "Peter Drucker",
-      "source_work": "Managing for Business Effectiveness, Harvard Business Review, 1963",
-      "apply": "Before automating a report with AI, ask who actually reads it. Kill it if nobody does."
+      "quote": "To know what you know and to know what you do not know — that is true knowledge.",
+      "author": "Confucius",
+      "source_work": "Analects, 2.17",
+      "apply": "In today's status report, split model health into 'verified' and 'assumed'. Leadership needs to see the second list."
     }
   ]
 }
