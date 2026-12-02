@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-01T22:50:00Z",
+  "generated_at": "2026-12-02T22:50:00Z",
   "bim": [
+    {
+      "category": "Software",
+      "title": "Vectorworks 2027: GPU engine and a context-aware AI Assistant",
+      "summary": "A rebuilt graphics engine (Metal on macOS, Vulkan on Windows) and an AI Assistant that reads the interface context without touching model data. AI-assisted geometry creation is being explored.",
+      "source": "ENGtechnica",
+      "url": "https://engtechnica.com/vectorworks-2027-advances-bim-with-gpu-acceleration-and-ai/",
+      "date": "2026-12-02"
+    },
+    {
+      "category": "Industry",
+      "title": "Buildots Enterprise: company-wide, AI-ready construction data",
+      "summary": "Buildots launched an enterprise data backbone plus an AI analyst ('Dot') for portfolio-level reporting across projects — aimed squarely at contractor leadership dashboards.",
+      "source": "PR Newswire",
+      "url": "https://prnewswire.com/il/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
+      "date": "2026-12-01"
+    },
     {
       "category": "AI in BIM",
       "title": "BIMO Toolbar 0.49 lets AI agents run Revit commands unattended",
@@ -8,14 +24,6 @@
       "source": "revit.news",
       "url": "https://www.revit.news/2026/11/bimo-toolbar-0-49-autonomous/",
       "date": "2026-11-27"
-    },
-    {
-      "category": "Industry",
-      "title": "Autodesk and Neilsoft open a digital-twin innovation centre",
-      "summary": "Built around a 10-storey campus running an Autodesk Tandem digital twin. Source is a market-report press release, so treat the framing with caution.",
-      "source": "openPR",
-      "url": "https://www.openpr.com/news/4704510/building-information-modeling-market-to-reach-usd-524-30",
-      "date": "2026-11-30"
     },
     {
       "category": "Software",
@@ -56,54 +64,46 @@
       "source": "AEC Magazine",
       "url": "https://aecmag.com/bim/",
       "date": "2026-11-23"
-    },
-    {
-      "category": "Software",
-      "title": "Pliera: new BIM platform aims at Revit",
-      "summary": "Pliera uses rule-based building configurators and openly targets Revit's position. Early stage, but another sign the authoring-tool market is opening up.",
-      "source": "AEC Magazine",
-      "url": "https://aecmag.com/bim/",
-      "date": "2026-11-18"
     }
   ],
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "Everton (A)",
-        "score": "1–1 D",
+        "opponent": "Sunderland (H)",
+        "score": "2–1 W",
         "competition": "Premier League",
-        "date": "2026-11-29"
+        "date": "2026-12-02"
       },
       "next": {
-        "opponent": "Sunderland",
-        "kickoff_utc": "2026-12-02T19:30:00Z",
+        "opponent": "Chelsea",
+        "kickoff_utc": "2026-12-05T12:30:00Z",
         "competition": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
       },
       "news": [
         {
-          "tag": "Injury",
-          "title": "Gravenberch and Gakpo ruled out of Sunderland game",
-          "summary": "Iraola confirmed both will miss Wednesday's match; Gravenberch has a heel injury and Liverpool are taking a patient approach. Five players in total are unavailable.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344",
-          "date": "2026-12-01"
+          "tag": "Result",
+          "title": "Barcola's stoppage-time winner beats Sunderland",
+          "summary": "Wirtz scored after 9 minutes, Isidor equalised on 33, and substitute Bradley Barcola won it deep in stoppage time after a blocked Mac Allister shot. Liverpool move up to third.",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-sunderland_mtc21883067/live-commentary.shtml",
+          "date": "2026-12-02"
         },
         {
           "tag": "Preview",
-          "title": "Iraola changes pre-match routine to fix home form",
-          "summary": "Small adjustments to the matchday routine before Sunderland at Anfield, three days before Chelsea away.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-sunderland-anfield-prematch-34991492",
-          "date": "2026-12-01"
+          "title": "Chelsea away on Saturday",
+          "summary": "Three days after Sunderland, Liverpool travel to Stamford Bridge (12:30 UK, 20:30 HKT).",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-liverpool-december",
+          "date": "2026-12-02"
         },
         {
-          "tag": "Result",
-          "title": "Everton fight back for 1–1 in the Merseyside derby",
-          "summary": "Szoboszlai scored early, but a Frimpong own goal levelled it. Liverpool stay fourth.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
-          "date": "2026-11-29"
+          "tag": "Injury",
+          "title": "Gravenberch and Gakpo still out",
+          "summary": "Both missed the Sunderland game; Gravenberch has a heel injury.",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -150,22 +150,22 @@
   },
   "think": [
     {
-      "quote": "If a man does not know to what port he is steering, no wind is favourable to him.",
-      "author": "Seneca",
-      "source_work": "Letters to Lucilius, 71",
-      "apply": "Before the next coordination meeting, write the one outcome it must produce. If you can't, cancel it."
+      "quote": "Purity of heart is to will one thing.",
+      "author": "Søren Kierkegaard",
+      "source_work": "Upbuilding Discourses in Various Spirits, 1847",
+      "apply": "Pick the one BIM outcome this project must deliver this month and say no to the request that doesn't serve it."
     },
     {
-      "quote": "Do nothing which is of no use.",
-      "author": "Miyamoto Musashi",
-      "source_work": "The Book of Five Rings, Ground Book",
-      "apply": "Look at your recurring BIM reports. Drop one that nobody acts on this week."
+      "quote": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
+      "author": "Sun Tzu",
+      "source_work": "The Art of War, ch. 3 (Giles translation)",
+      "apply": "Before the next subcontractor BIM kick-off, find out what their team can actually model — and be honest about your own team's gaps."
     },
     {
-      "quote": "Some things are within our power, while others are not.",
-      "author": "Epictetus",
-      "source_work": "Enchiridion, 1",
-      "apply": "Late consultant models aren't in your control; your clash-run cut-off date is. Publish it and hold it."
+      "quote": "Plan for what is difficult while it is easy; do what is great while it is small.",
+      "author": "Laozi",
+      "source_work": "Tao Te Ching, 63",
+      "apply": "Fix today the naming-convention drift you noticed in one model. In six months it will be in fifty."
     }
   ]
 }
