@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-02T22:50:00Z",
+  "generated_at": "2026-12-03T22:50:00Z",
   "bim": [
+    {
+      "category": "AI in BIM",
+      "title": "Pliera brings agentic AI to BIM",
+      "summary": "NeoBIM's Pliera, shown at BIM World Munich, is built around AI agents and generates 3D components from text and images. Still early, but a different model from bolting AI onto Revit.",
+      "source": "ENGtechnica",
+      "url": "https://engtechnica.com/pliera-brings-agentic-ai-to-bim/",
+      "date": "2026-12-03"
+    },
     {
       "category": "Software",
       "title": "Vectorworks 2027: GPU engine and a context-aware AI Assistant",
@@ -24,14 +32,6 @@
       "source": "revit.news",
       "url": "https://www.revit.news/2026/11/bimo-toolbar-0-49-autonomous/",
       "date": "2026-11-27"
-    },
-    {
-      "category": "Software",
-      "title": "Revit weekly roundup: Autodesk Assistant guidance and new AI add-ins",
-      "summary": "Autodesk published guidance on what Autodesk Assistant in Revit does well and how to check its output; several add-ins now expose open Revit models to AI assistants.",
-      "source": "revit.news",
-      "url": "https://revit.news/2026/11/revit-weekly-roundup-nov-23",
-      "date": "2026-11-29"
     },
     {
       "category": "Industry",
@@ -82,28 +82,28 @@
       },
       "news": [
         {
-          "tag": "Result",
-          "title": "Barcola's stoppage-time winner beats Sunderland",
-          "summary": "Wirtz scored after 9 minutes, Isidor equalised on 33, and substitute Bradley Barcola won it deep in stoppage time after a blocked Mac Allister shot. Liverpool move up to third.",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-sunderland_mtc21883067/live-commentary.shtml",
-          "date": "2026-12-02"
-        },
-        {
           "tag": "Preview",
-          "title": "Chelsea away on Saturday",
-          "summary": "Three days after Sunderland, Liverpool travel to Stamford Bridge (12:30 UK, 20:30 HKT).",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-liverpool-december",
-          "date": "2026-12-02"
+          "title": "Mac Allister avoids suspension for Chelsea trip",
+          "summary": "Mac Allister is expected back in the starting XI at Stamford Bridge on Saturday, with Nyoni likely to make way.",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/news/liverpool-receive-major-boost-for-chelsea-showdown-after-dramatic-sunderland-win_610368.html",
+          "date": "2026-12-03"
         },
         {
           "tag": "Injury",
-          "title": "Gravenberch and Gakpo still out",
-          "summary": "Both missed the Sunderland game; Gravenberch has a heel injury.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-cody-gakpo-injury-34991344",
-          "date": "2026-12-01"
+          "title": "Gravenberch almost certainly out; Gakpo progressing",
+          "summary": "Gravenberch's heel problem should rule him out at Chelsea. Gakpo is progressing well but Iraola gave no timeline.",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/injuries-and-suspensions/will-gravenberch-make-it-liverpool-injury-suspension-list-vs-chelsea_610373.html",
+          "date": "2026-12-03"
+        },
+        {
+          "tag": "Result",
+          "title": "Barcola's stoppage-time winner beats Sunderland",
+          "summary": "Wirtz scored early, Isidor equalised, and substitute Barcola won it 2–1 late on. Liverpool move up to third.",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-sunderland_mtc21883067/live-commentary.shtml",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -150,22 +150,22 @@
   },
   "think": [
     {
-      "quote": "Purity of heart is to will one thing.",
-      "author": "Søren Kierkegaard",
-      "source_work": "Upbuilding Discourses in Various Spirits, 1847",
-      "apply": "Pick the one BIM outcome this project must deliver this month and say no to the request that doesn't serve it."
+      "quote": "It is not that we have a short time to live, but that we waste a lot of it.",
+      "author": "Seneca",
+      "source_work": "On the Shortness of Life, 1",
+      "apply": "Count the hours your team spent last week on manual model exports. That's your first automation target."
     },
     {
-      "quote": "If you know the enemy and know yourself, you need not fear the result of a hundred battles.",
-      "author": "Sun Tzu",
-      "source_work": "The Art of War, ch. 3 (Giles translation)",
-      "apply": "Before the next subcontractor BIM kick-off, find out what their team can actually model — and be honest about your own team's gaps."
+      "quote": "The mechanic, who wishes to do his work well, must first sharpen his tools.",
+      "author": "Confucius",
+      "source_work": "Analects, 15.10 (Legge translation)",
+      "apply": "Spend an hour this week on the Revit template and shared parameters. Every model on the project inherits it."
     },
     {
-      "quote": "Plan for what is difficult while it is easy; do what is great while it is small.",
-      "author": "Laozi",
-      "source_work": "Tao Te Ching, 63",
-      "apply": "Fix today the naming-convention drift you noticed in one model. In six months it will be in fifty."
+      "quote": "The unexamined life is not worth living.",
+      "author": "Socrates",
+      "source_work": "Plato, Apology 38a",
+      "apply": "Run a 15-minute lessons-learned on the last clash cycle before starting the next one."
     }
   ]
 }
