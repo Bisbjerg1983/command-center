@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:50:00Z",
+  "generated_at": "2026-12-05T22:50:00Z",
   "bim": [
     {
       "category": "AI in BIM",
@@ -69,103 +69,93 @@
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "Sunderland (H)",
-        "score": "2–1 W",
+        "opponent": "Chelsea (A)",
+        "score": "0–3 L",
         "competition": "Premier League",
-        "date": "2026-12-02"
+        "date": "2026-12-05"
       },
-      "next": {
-        "opponent": "Chelsea",
-        "kickoff_utc": "2026-12-05T12:30:00Z",
-        "competition": "Premier League",
-        "venue": "Away"
-      },
+      "next": null,
       "news": [
         {
+          "tag": "Result",
+          "title": "Ten-man Liverpool beaten 3–0 at Chelsea",
+          "summary": "Caicedo headed Chelsea ahead on 17 minutes; Barcola was sent off for two quick yellows, and Emegha and Estêvão scored late. Liverpool stay third, three points ahead of Chelsea.",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/chelsea-liverpool_mtc21883036/live-commentary.shtml",
+          "date": "2026-12-05"
+        },
+        {
           "tag": "Preview",
-          "title": "Kerkez fit for Chelsea; no new injuries",
-          "summary": "Iraola reported no new problems after Sunderland. Kerkez shook off a knock; Gakpo and Gravenberch are expected to miss out. Chelsea are without Joao Pedro, Lacroix and James.",
+          "title": "Next: Champions League 8/9 Dec, then Leeds at Anfield",
+          "summary": "Champions League matchday six is on 8/9 December (opponent and kick-off not confirmed in today's sources). Leeds visit Anfield on Sat 12 Dec at 15:00 UK (23:00 HKT).",
           "source": "Liverpool FC",
-          "url": "https://liverpoolfc.com/news/injury-update-milos-kerkez-available-for-chelsea-clash",
-          "date": "2026-12-04"
+          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december",
+          "date": "2026-12-05"
         },
         {
           "tag": "Injury",
-          "title": "Leoni nearing return after more than a year out",
-          "summary": "Giovanni Leoni played 45 minutes for the U21s as he works back to fitness.",
+          "title": "Gakpo and Gravenberch still out",
+          "summary": "Both missed the Chelsea game; Leoni is close to a return after playing for the U21s.",
           "source": "This Is Anfield",
           "url": "https://www.thisisanfield.com/2026/12/chelsea-vs-liverpool-preview-premier-league-team-news-tv/",
           "date": "2026-12-04"
-        },
-        {
-          "tag": "Result",
-          "title": "Barcola's stoppage-time winner beats Sunderland",
-          "summary": "Wirtz scored early, Isidor equalised, and substitute Barcola won it 2–1 late on. Liverpool are third, six points clear of Chelsea.",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-sunderland_mtc21883067/live-commentary.shtml",
-          "date": "2026-12-02"
         }
       ]
     },
     "agf": {
       "last": {
-        "opponent": "Silkeborg (A)",
-        "score": "3–0 W",
+        "opponent": "Randers FC (H)",
+        "score": "2–2 D",
         "competition": "Superliga",
-        "date": "2026-11-29"
+        "date": "2026-12-05"
       },
-      "next": {
-        "opponent": "Randers FC",
-        "kickoff_utc": "2026-12-05T16:00:00Z",
-        "competition": "Superliga",
-        "venue": "Home"
-      },
+      "next": null,
       "news": [
         {
-          "tag": "Preview",
-          "title": "AGF v Randers: round 17 at Ceres Park on Saturday",
-          "summary": "Kick-off 17:00 Danish time. Previews list AGF 7th on 21 points; Randers have the league's fewest goals. Tipsbladet predicts a 2–0 AGF win, though Randers won their last two visits to Aarhus.",
-          "source": "Tipsbladet",
-          "url": "https://www.tipsbladet.dk/nyhed/superliga/agf-randers-fc-4",
-          "date": "2026-12-04"
-        },
-        {
           "tag": "Result",
-          "title": "AGF win 3–0 in Silkeborg in Jesper Hansen's record match",
-          "summary": "Arnstad (pen), Tchamche and Gretarsson scored as AGF moved back into the top six, in the game that gave Hansen the outright Superliga appearance record. Match date not confirmed by a second source.",
-          "source": "Bold.dk",
-          "url": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/agf-sejrede-i-hansens-rekordkamp",
-          "date": "2026-11-29"
-        },
-        {
-          "tag": "Result",
-          "title": "Earlier: 2–1 home win over Lyngby",
-          "summary": "Emmery and Jacob Andersen scored on 20 November to lift AGF into the top six for the first time this season.",
+          "title": "Bogere rescues a point deep in stoppage time",
+          "summary": "Randers led 2–0 through Sjølstad and Themsen. Tchamche pulled one back and James Bogere equalised in the 95th minute. Coach Jakob Poulsen was frustrated after AGF dominated but conceded on the counter.",
           "source": "TV 2 Sport",
-          "url": "https://sport.tv2.dk/live/fodbold/2026-11-20-agf-vinder-og-spiller-sig-i-top-6",
-          "date": "2026-11-20"
+          "url": "https://sport.tv2.dk/live/fodbold/2026-12-05-agf-redder-point-efter-vild-afslutning",
+          "date": "2026-12-05"
+        },
+        {
+          "tag": "Preview",
+          "title": "Last Superliga match of the year — winter break next",
+          "summary": "The Randers game was billed as AGF's final Superliga match of 2026; the league resumes after the winter break.",
+          "source": "KSDH",
+          "url": "https://ksdh.dk/nyheder/agf-randers-fc-james-bogere-redder-point-med-kampens-sidste-spark/",
+          "date": "2026-12-05"
+        },
+        {
+          "tag": "Result",
+          "title": "Point keeps AGF in the fight for the top six",
+          "summary": "The late draw is described as vital in the race for the championship round.",
+          "source": "Flashscore",
+          "url": "https://www.flashscore.com/news/soccer-superliga-last-gasp-bogere-hands-agf-vital-draw-against-randers-in-fight-for-top-six/4SHZ21Wi/",
+          "date": "2026-12-05"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "If you seek tranquillity, do less. Or more accurately, do what's essential.",
-      "author": "Marcus Aurelius",
-      "source_work": "Meditations, 4.24 (Hays translation)",
-      "apply": "Friday check: which three BIM tasks next week are essential? Delegate or drop the rest before you log off."
+      "quote": "Perceive that which cannot be seen with the eye.",
+      "author": "Miyamoto Musashi",
+      "source_work": "The Book of Five Rings, Ground Book",
+      "apply": "The clash count looks fine — but which trade hasn't uploaded a model in two weeks? Look for what's missing, not just what's wrong."
     },
     {
-      "quote": "Men are disturbed not by things, but by the views which they take of things.",
-      "author": "Epictetus",
-      "source_work": "Enchiridion, 5",
-      "apply": "A tense email from the design consultant is information, not an attack. Answer the issue, not the tone."
+      "quote": "It is the mark of an educated man to look for precision in each class of things just so far as the nature of the subject admits.",
+      "author": "Aristotle",
+      "source_work": "Nicomachean Ethics, I.3 (Ross translation)",
+      "apply": "Match the level of detail to the decision. Don't ask for LOD 400 where an LOD 200 massing answers the question."
     },
     {
-      "quote": "He who knows others is wise; he who knows himself is enlightened.",
-      "author": "Laozi",
-      "source_work": "Tao Te Ching, 33",
-      "apply": "Notice which coordination problem you always tackle last. That's the one to start Monday with."
+      "quote": "All of humanity's problems stem from man's inability to sit quietly in a room alone.",
+      "author": "Blaise Pascal",
+      "source_work": "Pensées, 139",
+      "apply": "Block 30 minutes on Monday with no meetings and no Teams. Use it to decide, not to react."
     }
   ]
 }
