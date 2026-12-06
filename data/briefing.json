@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-05T22:50:00Z",
+  "generated_at": "2026-12-06T22:50:00Z",
   "bim": [
+    {
+      "category": "AI in BIM",
+      "title": "FRENZ: hand-drawn plan to 41 Revit sheets via Claude",
+      "summary": "A Japanese BIM school built a seven-step chain from a sketch to 41 Revit drawing sheets, connected through its own MCP server rather than an Autodesk tool. Vendor-reported, not independently verified.",
+      "source": "revit.news",
+      "url": "https://www.revit.news/2026/12/frenz-revit-hand-sketch-drawing-sheets/",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "AI in BIM",
+      "title": "AutoMEP now runs inside ChatGPT and Claude",
+      "summary": "The MEP drafting tool can be driven from ChatGPT or Claude for DWG and Revit edits. No launch date or tested Revit versions given — check before piloting on live MEP models.",
+      "source": "revit.news",
+      "url": "https://www.revit.news/2026/12/automep-chatgpt-claude/",
+      "date": "2026-12-02"
+    },
     {
       "category": "AI in BIM",
       "title": "Pliera brings agentic AI to BIM",
@@ -48,22 +64,6 @@
       "source": "AEC Magazine",
       "url": "https://aecmag.com/cad/nomic-extends-ai-agents-into-cad-drafting-and-bim/",
       "date": "2026-11-25"
-    },
-    {
-      "category": "AI in BIM",
-      "title": "BIMvision AI Agent: ask IFC models questions in plain language",
-      "summary": "Presented at BIM World Munich, the plugin lets users query IFC models in natural language. Useful for site staff who need answers from the model without Navisworks skills.",
-      "source": "BIMvision",
-      "url": "https://bimvision.eu/meet-us-at-bim-world-munich-2026/",
-      "date": "2026-11-25"
-    },
-    {
-      "category": "Industry",
-      "title": "Buro Happold teams up with Motif",
-      "summary": "The partnership links AI-driven design with deterministic engineering computation — an attempt to keep AI output checkable, which matters for anything that reaches a contractor's model.",
-      "source": "AEC Magazine",
-      "url": "https://aecmag.com/bim/",
-      "date": "2026-11-23"
     }
   ],
   "football": {
@@ -74,7 +74,12 @@
         "competition": "Premier League",
         "date": "2026-12-05"
       },
-      "next": null,
+      "next": {
+        "opponent": "FC Porto",
+        "kickoff_utc": "2026-12-09T20:00:00Z",
+        "competition": "Champions League",
+        "venue": "Home"
+      },
       "news": [
         {
           "tag": "Result",
@@ -86,11 +91,11 @@
         },
         {
           "tag": "Preview",
-          "title": "Next: Champions League 8/9 Dec, then Leeds at Anfield",
-          "summary": "Champions League matchday six is on 8/9 December (opponent and kick-off not confirmed in today's sources). Leeds visit Anfield on Sat 12 Dec at 15:00 UK (23:00 HKT).",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december",
-          "date": "2026-12-05"
+          "title": "Porto at Anfield on Wednesday, Leeds on Saturday",
+          "summary": "Champions League matchday six: Liverpool v Porto, Wed 9 Dec at 20:00 UK (04:00 HKT Thursday). Then Leeds at Anfield, Sat 12 Dec at 15:00 UK.",
+          "source": "TV Guide UK",
+          "url": "https://www.tvguide.co.uk/sport/football/fixtures/liverpool-vs-porto-20261209-a72acccec7",
+          "date": "2026-12-06"
         },
         {
           "tag": "Injury",
@@ -140,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "Perceive that which cannot be seen with the eye.",
-      "author": "Miyamoto Musashi",
-      "source_work": "The Book of Five Rings, Ground Book",
-      "apply": "The clash count looks fine — but which trade hasn't uploaded a model in two weeks? Look for what's missing, not just what's wrong."
+      "quote": "He who is everywhere is nowhere.",
+      "author": "Seneca",
+      "source_work": "Letters to Lucilius, 2",
+      "apply": "If you're in every project's coordination meeting, you're leading none of them. Pick the two where you add most and delegate the rest."
     },
     {
-      "quote": "It is the mark of an educated man to look for precision in each class of things just so far as the nature of the subject admits.",
+      "quote": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap.",
+      "author": "Zhuangzi",
+      "source_work": "Zhuangzi, ch. 26 (Watson translation)",
+      "apply": "The BIM execution plan exists for coordinated, buildable models. If a clause doesn't serve that, stop enforcing it."
+    },
+    {
+      "quote": "Well begun is half done.",
       "author": "Aristotle",
-      "source_work": "Nicomachean Ethics, I.3 (Ross translation)",
-      "apply": "Match the level of detail to the decision. Don't ask for LOD 400 where an LOD 200 massing answers the question."
-    },
-    {
-      "quote": "All of humanity's problems stem from man's inability to sit quietly in a room alone.",
-      "author": "Blaise Pascal",
-      "source_work": "Pensées, 139",
-      "apply": "Block 30 minutes on Monday with no meetings and no Teams. Use it to decide, not to react."
+      "source_work": "Politics, V.4 (quoting a proverb)",
+      "apply": "Spend Monday morning getting the week's model-exchange dates agreed. Everything after runs smoother."
     }
   ]
 }
