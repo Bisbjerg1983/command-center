@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-06T22:50:00Z",
+  "generated_at": "2026-12-07T22:50:00Z",
   "bim": [
+    {
+      "category": "Industry",
+      "title": "Malaysia's PWD completes 14 BIM labs nationwide",
+      "summary": "Malaysia's Public Works Department finished 14 BIM labs (RM40.26m) as training and facilitation centres to cut design errors and extra costs — a signal of public-sector BIM push in the region.",
+      "source": "New Straits Times",
+      "url": "https://nst.com.my/news/nation/2026/12/1594086/pwd-completes-14-bim-labs-cut-design-errors-extra-costs",
+      "date": "2026-12-07"
+    },
+    {
+      "category": "Software",
+      "title": "That Open Platform: open-source BIM goes commercial",
+      "summary": "That Open Company launched a commercial platform built on open-source BIM tools, framing open source plus AI as a challenge to how Revit-style software is priced and built.",
+      "source": "ENGtechnica",
+      "url": "https://engtechnica.com/open-source-bim-challenges-revits-dominance/",
+      "date": "2026-12-07"
+    },
     {
       "category": "AI in BIM",
       "title": "FRENZ: hand-drawn plan to 41 Revit sheets via Claude",
@@ -48,22 +64,6 @@
       "source": "revit.news",
       "url": "https://www.revit.news/2026/11/bimo-toolbar-0-49-autonomous/",
       "date": "2026-11-27"
-    },
-    {
-      "category": "Industry",
-      "title": "Construction trusts AI to advise, not decide",
-      "summary": "A Construction AI Confidence Index finds strong support for AI compiling project information and advising, but confidence drops sharply when AI makes the final call. A useful framing when pitching AI tools to project leadership.",
-      "source": "Build in Digital",
-      "url": "https://buildindigital.com/construction-trusts-ai-to-advise-not-decide",
-      "date": "2026-11-30"
-    },
-    {
-      "category": "AI in BIM",
-      "title": "Nomic extends AI agents into CAD drafting and BIM",
-      "summary": "Nomic is rolling out Revit and AutoCAD add-ins so its agents work inside live models and drawings; nothing is applied without approval. Worth watching for drawing production and model QA.",
-      "source": "AEC Magazine",
-      "url": "https://aecmag.com/cad/nomic-extends-ai-agents-into-cad-drafting-and-bim/",
-      "date": "2026-11-25"
     }
   ],
   "football": {
@@ -91,11 +91,11 @@
         },
         {
           "tag": "Preview",
-          "title": "Porto at Anfield on Wednesday, Leeds on Saturday",
-          "summary": "Champions League matchday six: Liverpool v Porto, Wed 9 Dec at 20:00 UK (04:00 HKT Thursday). Then Leeds at Anfield, Sat 12 Dec at 15:00 UK.",
-          "source": "TV Guide UK",
-          "url": "https://www.tvguide.co.uk/sport/football/fixtures/liverpool-vs-porto-20261209-a72acccec7",
-          "date": "2026-12-06"
+          "title": "Porto at Anfield: Liverpool need a response",
+          "summary": "Liverpool host Liga Portugal leaders Porto after the 3–0 loss at Chelsea. Previews say Frimpong may miss out with illness and Gomez could start at right-back; Gakpo, Gravenberch, Ekitiké and Leoni are listed as out or doubtful.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/liverpool-must-bounce-back-porto-115000885.html",
+          "date": "2026-12-07"
         },
         {
           "tag": "Injury",
@@ -145,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "He who is everywhere is nowhere.",
-      "author": "Seneca",
-      "source_work": "Letters to Lucilius, 2",
-      "apply": "If you're in every project's coordination meeting, you're leading none of them. Pick the two where you add most and delegate the rest."
+      "quote": "Character is destiny.",
+      "author": "Heraclitus",
+      "source_work": "Fragment B119",
+      "apply": "The way you run a tense clash review today is how the team will run them when you're not in the room."
     },
     {
-      "quote": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap.",
-      "author": "Zhuangzi",
-      "source_work": "Zhuangzi, ch. 26 (Watson translation)",
-      "apply": "The BIM execution plan exists for coordinated, buildable models. If a clause doesn't serve that, stop enforcing it."
+      "quote": "When I walk along with two others, they may serve me as my teachers.",
+      "author": "Confucius",
+      "source_work": "Analects, 7.22 (Legge translation)",
+      "apply": "Ask the most junior modeller on the team what slows them down most. Fix one thing they name."
     },
     {
-      "quote": "Well begun is half done.",
-      "author": "Aristotle",
-      "source_work": "Politics, V.4 (quoting a proverb)",
-      "apply": "Spend Monday morning getting the week's model-exchange dates agreed. Everything after runs smoother."
+      "quote": "Never esteem anything as of advantage to you that will make you break your word or lose your self-respect.",
+      "author": "Marcus Aurelius",
+      "source_work": "Meditations, 3.7 (Long translation)",
+      "apply": "If a deadline means signing off a model you haven't checked, say so now — not after the RFIs arrive."
     }
   ]
 }
