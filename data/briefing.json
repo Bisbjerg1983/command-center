@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:50:00Z",
+  "generated_at": "2026-12-08T22:50:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -82,28 +82,28 @@
       },
       "news": [
         {
-          "tag": "Result",
-          "title": "Ten-man Liverpool beaten 3–0 at Chelsea",
-          "summary": "Caicedo headed Chelsea ahead on 17 minutes; Barcola was sent off for two quick yellows, and Emegha and Estêvão scored late. Liverpool stay third, three points ahead of Chelsea.",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/chelsea-liverpool_mtc21883036/live-commentary.shtml",
-          "date": "2026-12-05"
-        },
-        {
           "tag": "Preview",
-          "title": "Porto at Anfield: Liverpool need a response",
-          "summary": "Liverpool host Liga Portugal leaders Porto after the 3–0 loss at Chelsea. Previews say Frimpong may miss out with illness and Gomez could start at right-back; Gakpo, Gravenberch, Ekitiké and Leoni are listed as out or doubtful.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/liverpool-must-bounce-back-porto-115000885.html",
-          "date": "2026-12-07"
+          "title": "Iraola: Porto is 'very important' in the fight for the top eight",
+          "summary": "Liverpool are fifth in the league phase (four wins, one defeat); Porto are 22nd. A pre-match tribute to Diogo Jota and André Silva is planned. Kick-off 04:00 HKT Thursday.",
+          "source": "Liverpool FC",
+          "url": "https://liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-porto-analysis-massive-ucl-contest",
+          "date": "2026-12-08"
         },
         {
           "tag": "Injury",
-          "title": "Gakpo and Gravenberch still out",
-          "summary": "Both missed the Chelsea game; Leoni is close to a return after playing for the U21s.",
-          "source": "This Is Anfield",
-          "url": "https://www.thisisanfield.com/2026/12/chelsea-vs-liverpool-preview-premier-league-team-news-tv/",
-          "date": "2026-12-04"
+          "title": "Gakpo and Frimpong back in training; Gravenberch still out",
+          "summary": "Iraola said Gakpo would train with the group but it's 'still a bit early'. Frimpong was pictured in open training after illness. Gravenberch's heel injury keeps him out.",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/cody-gakpo-jeremie-frimpong-training-35028539",
+          "date": "2026-12-08"
+        },
+        {
+          "tag": "Result",
+          "title": "Ten-man Liverpool beaten 3–0 at Chelsea",
+          "summary": "Caicedo, Emegha and Estêvão scored after Barcola's sending-off. Liverpool remain third in the Premier League.",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/chelsea-liverpool_mtc21883036/live-commentary.shtml",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -145,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "Character is destiny.",
-      "author": "Heraclitus",
-      "source_work": "Fragment B119",
-      "apply": "The way you run a tense clash review today is how the team will run them when you're not in the room."
+      "quote": "No great thing is created suddenly.",
+      "author": "Epictetus",
+      "source_work": "Discourses, 1.15",
+      "apply": "Your digital-delivery maturity won't jump in one project. Pick one practice to make standard by year-end."
     },
     {
-      "quote": "When I walk along with two others, they may serve me as my teachers.",
-      "author": "Confucius",
-      "source_work": "Analects, 7.22 (Legge translation)",
-      "apply": "Ask the most junior modeller on the team what slows them down most. Fix one thing they name."
+      "quote": "Attention is the rarest and purest form of generosity.",
+      "author": "Simone Weil",
+      "source_work": "Letter to Joë Bousquet, 1942",
+      "apply": "In today's one-to-one, close the laptop. Full attention for 20 minutes beats an hour half-listening."
     },
     {
-      "quote": "Never esteem anything as of advantage to you that will make you break your word or lose your self-respect.",
-      "author": "Marcus Aurelius",
-      "source_work": "Meditations, 3.7 (Long translation)",
-      "apply": "If a deadline means signing off a model you haven't checked, say so now — not after the RFIs arrive."
+      "quote": "All things excellent are as difficult as they are rare.",
+      "author": "Baruch Spinoza",
+      "source_work": "Ethics, Part V, Prop. 42, Scholium",
+      "apply": "A genuinely clash-free federated model is rare because it's hard. Budget the time for it instead of hoping."
     }
   ]
 }
