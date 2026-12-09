@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-08T22:50:00Z",
+  "generated_at": "2026-12-09T22:50:00Z",
   "bim": [
+    {
+      "category": "Industry",
+      "title": "Autodesk: AI embedded across platforms, not sold separately",
+      "summary": "At a Barclays tech conference Autodesk said AI is built into its platforms rather than a separate product, with around 300 people working on generative AI for the physical world. Expect AI features to arrive inside existing licences rather than as add-ons.",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/news/transcripts/autodesk-at-barclays-tech-conference-ai-push-and-growth-plan-93CH-5077627",
+      "date": "2026-12-09"
+    },
     {
       "category": "Industry",
       "title": "Malaysia's PWD completes 14 BIM labs nationwide",
@@ -56,54 +64,46 @@
       "source": "PR Newswire",
       "url": "https://prnewswire.com/il/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
       "date": "2026-12-01"
-    },
-    {
-      "category": "AI in BIM",
-      "title": "BIMO Toolbar 0.49 lets AI agents run Revit commands unattended",
-      "summary": "The Revit add-in adds an opt-in autonomous mode with three settings: disabled, confirm each operation, or autonomous. A concrete example of the governance question: who approves what an agent changes in your model?",
-      "source": "revit.news",
-      "url": "https://www.revit.news/2026/11/bimo-toolbar-0-49-autonomous/",
-      "date": "2026-11-27"
     }
   ],
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "Chelsea (A)",
-        "score": "0–3 L",
-        "competition": "Premier League",
-        "date": "2026-12-05"
+        "opponent": "FC Porto (H)",
+        "score": "1–2 L",
+        "competition": "Champions League",
+        "date": "2026-12-09"
       },
       "next": {
-        "opponent": "FC Porto",
-        "kickoff_utc": "2026-12-09T20:00:00Z",
-        "competition": "Champions League",
+        "opponent": "Leeds United",
+        "kickoff_utc": "2026-12-12T15:00:00Z",
+        "competition": "Premier League",
         "venue": "Home"
       },
       "news": [
         {
-          "tag": "Preview",
-          "title": "Iraola: Porto is 'very important' in the fight for the top eight",
-          "summary": "Liverpool are fifth in the league phase (four wins, one defeat); Porto are 22nd. A pre-match tribute to Diogo Jota and André Silva is planned. Kick-off 04:00 HKT Thursday.",
+          "tag": "Result",
+          "title": "Late collapse: Porto win 2–1 at Anfield",
+          "summary": "Wirtz put Liverpool ahead on 60 minutes, but Pepe equalised on 80 and Borja Sainz won it late after an Alisson error. A blow to Liverpool's top-eight hopes.",
           "source": "Liverpool FC",
-          "url": "https://liverpoolfc.com/news/andoni-iraola-press-conference-liverpool-porto-analysis-massive-ucl-contest",
-          "date": "2026-12-08"
+          "url": "https://www.liverpoolfc.com/news/champions-league-match-report-porto-anfield",
+          "date": "2026-12-09"
+        },
+        {
+          "tag": "Preview",
+          "title": "Leeds at Anfield on Saturday",
+          "summary": "Two straight defeats (Chelsea, Porto) put pressure on the Leeds game: Sat 12 Dec, 15:00 UK / 23:00 HKT.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december",
+          "date": "2026-12-09"
         },
         {
           "tag": "Injury",
           "title": "Gakpo and Frimpong back in training; Gravenberch still out",
-          "summary": "Iraola said Gakpo would train with the group but it's 'still a bit early'. Frimpong was pictured in open training after illness. Gravenberch's heel injury keeps him out.",
+          "summary": "Gakpo and Frimpong returned to training before Porto; Gravenberch remains out with a heel injury.",
           "source": "Liverpool.com",
           "url": "https://www.liverpool.com/liverpool-fc-news/features/cody-gakpo-jeremie-frimpong-training-35028539",
           "date": "2026-12-08"
-        },
-        {
-          "tag": "Result",
-          "title": "Ten-man Liverpool beaten 3–0 at Chelsea",
-          "summary": "Caicedo, Emegha and Estêvão scored after Barcola's sending-off. Liverpool remain third in the Premier League.",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/chelsea-liverpool_mtc21883036/live-commentary.shtml",
-          "date": "2026-12-05"
         }
       ]
     },
@@ -145,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "No great thing is created suddenly.",
-      "author": "Epictetus",
-      "source_work": "Discourses, 1.15",
-      "apply": "Your digital-delivery maturity won't jump in one project. Pick one practice to make standard by year-end."
+      "quote": "What does not kill me makes me stronger.",
+      "author": "Friedrich Nietzsche",
+      "source_work": "Twilight of the Idols, Maxims 8",
+      "apply": "After a bad model audit, write down the one process change it forces. A failure without a change is just a failure."
     },
     {
-      "quote": "Attention is the rarest and purest form of generosity.",
-      "author": "Simone Weil",
-      "source_work": "Letter to Joë Bousquet, 1942",
-      "apply": "In today's one-to-one, close the laptop. Full attention for 20 minutes beats an hour half-listening."
+      "quote": "When you have faults, do not fear to abandon them.",
+      "author": "Confucius",
+      "source_work": "Analects, 1.8 (Legge translation)",
+      "apply": "If the naming convention you introduced isn't working, say so and change it. Defending it costs more."
     },
     {
-      "quote": "All things excellent are as difficult as they are rare.",
-      "author": "Baruch Spinoza",
-      "source_work": "Ethics, Part V, Prop. 42, Scholium",
-      "apply": "A genuinely clash-free federated model is rare because it's hard. Budget the time for it instead of hoping."
+      "quote": "What do I know?",
+      "author": "Michel de Montaigne",
+      "source_work": "Essays, II.12 (his motto, 'Que sais-je?')",
+      "apply": "Before the next design review, list three assumptions in the model nobody has verified. Check one."
     }
   ]
 }
