@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-09T22:50:00Z",
+  "generated_at": "2026-12-10T22:50:00Z",
   "bim": [
+    {
+      "category": "Industry",
+      "title": "Miter Intelligence: AI agent for construction back offices",
+      "summary": "Miter launched an assistant that answers questions and does work from contractors' payroll, HR, time, job-cost and spend data, waiting for approval before changes. Not BIM, but a sign of where AI lands first in contractor operations.",
+      "source": "PR Newswire",
+      "url": "https://prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html",
+      "date": "2026-12-09"
+    },
     {
       "category": "Industry",
       "title": "Autodesk: AI embedded across platforms, not sold separately",
@@ -42,14 +50,6 @@
       "date": "2026-12-02"
     },
     {
-      "category": "AI in BIM",
-      "title": "Pliera brings agentic AI to BIM",
-      "summary": "NeoBIM's Pliera, shown at BIM World Munich, is built around AI agents and generates 3D components from text and images. Still early, but a different model from bolting AI onto Revit.",
-      "source": "ENGtechnica",
-      "url": "https://engtechnica.com/pliera-brings-agentic-ai-to-bim/",
-      "date": "2026-12-03"
-    },
-    {
       "category": "Software",
       "title": "Vectorworks 2027: GPU engine and a context-aware AI Assistant",
       "summary": "A rebuilt graphics engine (Metal on macOS, Vulkan on Windows) and an AI Assistant that reads the interface context without touching model data. AI-assisted geometry creation is being explored.",
@@ -82,28 +82,28 @@
       },
       "news": [
         {
-          "tag": "Result",
-          "title": "Late collapse: Porto win 2–1 at Anfield",
-          "summary": "Wirtz put Liverpool ahead on 60 minutes, but Pepe equalised on 80 and Borja Sainz won it late after an Alisson error. A blow to Liverpool's top-eight hopes.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/champions-league-match-report-porto-anfield",
-          "date": "2026-12-09"
+          "tag": "Injury",
+          "title": "Van Dijk doubtful for Leeds; Barcola suspended",
+          "summary": "Iraola said Van Dijk finished the Chelsea game in pain and wasn't risked; one report says Liverpool could be without seven players. Barcola serves a suspension.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/liverpool-xi-vs-leeds-confirmed-182646086.html",
+          "date": "2026-12-10"
+        },
+        {
+          "tag": "Contract",
+          "title": "Alisson wants to stay beyond 2027",
+          "summary": "Alisson's deal expires in June 2027; he has said he wants to stay, and the club have reportedly held two meetings about an extension.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/fabrizio-romano-shares-positive-liverpool-205000570.html",
+          "date": "2026-12-10"
         },
         {
           "tag": "Preview",
-          "title": "Leeds at Anfield on Saturday",
-          "summary": "Two straight defeats (Chelsea, Porto) put pressure on the Leeds game: Sat 12 Dec, 15:00 UK / 23:00 HKT.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december",
-          "date": "2026-12-09"
-        },
-        {
-          "tag": "Injury",
-          "title": "Gakpo and Frimpong back in training; Gravenberch still out",
-          "summary": "Gakpo and Frimpong returned to training before Porto; Gravenberch remains out with a heel injury.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/cody-gakpo-jeremie-frimpong-training-35028539",
-          "date": "2026-12-08"
+          "title": "In-form Leeds visit Anfield on Saturday",
+          "summary": "Liverpool (3rd) have lost two in a row; Leeds (5th) have won four of their last five. Sat 12 Dec, 15:00 UK / 23:00 HKT.",
+          "source": "Sports Calendar",
+          "url": "https://sportscalendar.io/article/151171",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -145,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "What does not kill me makes me stronger.",
-      "author": "Friedrich Nietzsche",
-      "source_work": "Twilight of the Idols, Maxims 8",
-      "apply": "After a bad model audit, write down the one process change it forces. A failure without a change is just a failure."
+      "quote": "Men learn while they teach.",
+      "author": "Seneca",
+      "source_work": "Letters to Lucilius, 7",
+      "apply": "Have a junior modeller walk you through their clash-fix workflow. You'll both find the gap."
     },
     {
-      "quote": "When you have faults, do not fear to abandon them.",
-      "author": "Confucius",
-      "source_work": "Analects, 1.8 (Legge translation)",
-      "apply": "If the naming convention you introduced isn't working, say so and change it. Defending it costs more."
+      "quote": "Knowledge itself is power.",
+      "author": "Francis Bacon",
+      "source_work": "Meditationes Sacrae, 1597",
+      "apply": "Model data locked in one person's head or local folder is power wasted. Get it into the CDE this week."
     },
     {
-      "quote": "What do I know?",
-      "author": "Michel de Montaigne",
-      "source_work": "Essays, II.12 (his motto, 'Que sais-je?')",
-      "apply": "Before the next design review, list three assumptions in the model nobody has verified. Check one."
+      "quote": "Not hearing is not as good as hearing, hearing is not as good as seeing, seeing is not as good as knowing, knowing is not as good as acting.",
+      "author": "Xunzi",
+      "source_work": "Xunzi, ch. 8",
+      "apply": "Don't sign off the as-built from the model alone. Walk the floor once before you close it out."
     }
   ]
 }
