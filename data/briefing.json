@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-10T22:50:00Z",
+  "generated_at": "2026-12-11T22:55:00Z",
   "bim": [
+    {
+      "category": "Platforms",
+      "title": "Nemetschek moves toward one shared BIM ecosystem",
+      "summary": "At Graphisoft Ignite 2026, Graphisoft, Allplan and Vectorworks showed shared development, an Open Collaboration Platform that links multidisciplinary data at object level, and an Archicad MCP server that lets AI agents work directly on models.",
+      "source": "ENGtechnica",
+      "url": "https://engtechnica.com/nemetschek-moves-toward-a-unified-bim-ecosystem/",
+      "date": "2026-12-11"
+    },
+    {
+      "category": "Industry",
+      "title": "Bentley: AI productivity named one of three growth bets",
+      "summary": "At the Nasdaq London investor conference, Bentley's CEO pointed to resources, asset analytics and AI-driven productivity, and said Q3 ARR growth accelerated to 13%.",
+      "source": "Investing.com",
+      "url": "https://investing.com/news/transcripts/bentley-systems-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073053",
+      "date": "2026-12-08"
+    },
     {
       "category": "Industry",
       "title": "Miter Intelligence: AI agent for construction back offices",
@@ -48,22 +64,6 @@
       "source": "revit.news",
       "url": "https://www.revit.news/2026/12/automep-chatgpt-claude/",
       "date": "2026-12-02"
-    },
-    {
-      "category": "Software",
-      "title": "Vectorworks 2027: GPU engine and a context-aware AI Assistant",
-      "summary": "A rebuilt graphics engine (Metal on macOS, Vulkan on Windows) and an AI Assistant that reads the interface context without touching model data. AI-assisted geometry creation is being explored.",
-      "source": "ENGtechnica",
-      "url": "https://engtechnica.com/vectorworks-2027-advances-bim-with-gpu-acceleration-and-ai/",
-      "date": "2026-12-02"
-    },
-    {
-      "category": "Industry",
-      "title": "Buildots Enterprise: company-wide, AI-ready construction data",
-      "summary": "Buildots launched an enterprise data backbone plus an AI analyst ('Dot') for portfolio-level reporting across projects — aimed squarely at contractor leadership dashboards.",
-      "source": "PR Newswire",
-      "url": "https://prnewswire.com/il/news-releases/buildots-enterprise-launches-providing-a-new-ai-ready-data-backbone-for-construction-302953781.html",
-      "date": "2026-12-01"
     }
   ],
   "football": {
@@ -83,24 +83,32 @@
       "news": [
         {
           "tag": "Injury",
-          "title": "Van Dijk doubtful for Leeds; Barcola suspended",
-          "summary": "Van Dijk finished the Chelsea game in pain and the club chose not to risk him; one report says Liverpool could be without seven players. Barcola serves a suspension.",
+          "title": "Van Dijk doubtful with knee swelling",
+          "summary": "Iraola says Van Dijk has had discomfort since the international break, missed the Porto game with a swollen knee and sat out Thursday's training; he is assessed day by day. Araujo and Gomez likely continue if he is out.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50751232/virgil-van-dijk-liverpool-leeds-team-news",
+          "date": "2026-12-11"
+        },
+        {
+          "tag": "Team news",
+          "title": "Mac Allister and Barcola suspended, Gravenberch injured",
+          "summary": "Both serve domestic suspensions against Leeds; Gravenberch remains out injured.",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/iraola-reveals-van-dijk-injury-latest-in-liverpool-squad-update-before-leeds-clash_610997.html",
+          "date": "2026-12-11"
+        },
+        {
+          "tag": "Preview",
+          "title": "Liverpool need a response after two defeats",
+          "summary": "A 3–0 loss at Chelsea and 1–2 at home to Porto. In-form Leeds (5th, four wins in five) visit Anfield on Sat 12 Dec, 15:00 UK / 23:00 HKT.",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/articles/liverpool-xi-vs-leeds-confirmed-182646086.html",
-          "date": "2026-12-10"
+          "url": "https://sports.yahoo.com/soccer/articles/liverpool-vs-leeds-premier-league-161243619.html",
+          "date": "2026-12-11"
         },
         {
           "tag": "Contract",
           "title": "Alisson wants to stay beyond 2027",
-          "summary": "Alisson's deal expires in June 2027. He has said he wants to stay, and two meetings have reportedly been held about an extension.",
-          "source": "Sports Calendar",
-          "url": "https://sportscalendar.io/article/151171",
-          "date": "2026-12-10"
-        },
-        {
-          "tag": "Preview",
-          "title": "In-form Leeds visit Anfield on Saturday",
-          "summary": "Leeds (5th) have won four of their last five. Liverpool come in off a 1–2 home defeat to Porto. Sat 12 Dec, 15:00 UK / 23:00 HKT.",
+          "summary": "His deal expires in June 2027; two meetings have reportedly been held about an extension.",
           "source": "Sports Calendar",
           "url": "https://sportscalendar.io/article/151171",
           "date": "2026-12-10"
@@ -145,22 +153,22 @@
   },
   "think": [
     {
-      "quote": "Men learn while they teach.",
-      "author": "Seneca",
-      "source_work": "Letters to Lucilius, 7",
-      "apply": "Have a junior modeller walk you through their clash-fix workflow. You'll both find the gap."
+      "quote": "Divide each of the difficulties under examination into as many parts as possible, and as might be necessary for its adequate solution.",
+      "author": "René Descartes",
+      "source_work": "Discourse on the Method, Part II",
+      "apply": "A 900-clash report is not one problem. Split it by level and trade, and hand each owner only their slice."
     },
     {
-      "quote": "Knowledge itself is power.",
-      "author": "Francis Bacon",
-      "source_work": "Meditationes Sacrae, 1597",
-      "apply": "Model data locked in one person's head or local folder is power wasted. Get it into the CDE this week."
+      "quote": "Out of timber so crooked as that from which man is made nothing entirely straight can be built.",
+      "author": "Immanuel Kant",
+      "source_work": "Idea for a Universal History, 1784",
+      "apply": "Design the BEP for how people actually work, not how they should. Make the right way the easy way."
     },
     {
-      "quote": "Not hearing is not as good as hearing, hearing is not as good as seeing, seeing is not as good as knowing, knowing is not as good as acting.",
-      "author": "Xunzi",
-      "source_work": "Xunzi, ch. 8",
-      "apply": "Don't sign off the as-built from the model alone. Walk the floor once before you close it out."
+      "quote": "Whereof one cannot speak, thereof one must be silent.",
+      "author": "Ludwig Wittgenstein",
+      "source_work": "Tractatus Logico-Philosophicus, 7",
+      "apply": "If a model area hasn't been verified, don't report it green. Say 'unverified' to the PM."
     }
   ]
 }
