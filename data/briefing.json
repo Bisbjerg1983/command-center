@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-12T22:55:00Z",
+  "generated_at": "2026-12-13T22:55:00Z",
   "bim": [
+    {
+      "category": "Digital twin",
+      "title": "Twinit adds governance for AI-built asset apps; Haskoning signs on",
+      "summary": "Twinit launched governance controls for AI-built digital twin apps. Haskoning signed a multi-year deal to build its AI solutions on the platform.",
+      "source": "openPR",
+      "url": "https://openpr.com/news/4713259/twinit-closes-the-governance-gap-in-ai-built-apps-for-physical",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Revit",
+      "title": "Next-gen Revit: one AI agent running up to 1,000 parallel agents",
+      "summary": "AEC Magazine reports that Autodesk's universal agent (October) plans and executes work across architecture, structure, MEP and documentation, running about 100 parallel agents. A December release targets 1,000.",
+      "source": "AEC Magazine",
+      "url": "https://aecmag.com/bim/the-next-generation-of-revit-is-not-revit/",
+      "date": "2026-12"
+    },
     {
       "category": "Platforms",
       "title": "ODA opens its CAD and BIM tools to AI agents",
@@ -48,22 +64,6 @@
       "source": "New Straits Times",
       "url": "https://nst.com.my/news/nation/2026/12/1594086/pwd-completes-14-bim-labs-cut-design-errors-extra-costs",
       "date": "2026-12-07"
-    },
-    {
-      "category": "Software",
-      "title": "That Open Platform: open-source BIM goes commercial",
-      "summary": "That Open Company launched a commercial platform built on open-source BIM tools, framing open source plus AI as a challenge to how Revit-style software is priced and built.",
-      "source": "ENGtechnica",
-      "url": "https://engtechnica.com/open-source-bim-challenges-revits-dominance/",
-      "date": "2026-12-07"
-    },
-    {
-      "category": "AI in BIM",
-      "title": "FRENZ: hand-drawn plan to 41 Revit sheets via Claude",
-      "summary": "A Japanese BIM school built a seven-step chain from a sketch to 41 Revit drawing sheets, connected through its own MCP server rather than an Autodesk tool. Vendor-reported, not independently verified.",
-      "source": "revit.news",
-      "url": "https://www.revit.news/2026/12/frenz-revit-hand-sketch-drawing-sheets/",
-      "date": "2026-12-03"
     }
   ],
   "football": {
@@ -77,7 +77,7 @@
       "next": {
         "opponent": "AFC Bournemouth (H)",
         "kickoff_utc": "2026-12-16T20:00:00Z",
-        "competition": "Carabao Cup (kick-off time unconfirmed)",
+        "competition": "Carabao Cup QF",
         "venue": "Home"
       },
       "news": [
@@ -98,12 +98,12 @@
           "date": "2026-12-12"
         },
         {
-          "tag": "Fixtures",
-          "title": "Bournemouth in the Carabao Cup, then Spurs",
-          "summary": "Bournemouth at home on Wed 16 Dec. Sources disagree on kick-off (20:00 or 20:15 UK), which is about 04:00 HKT Thursday. Tottenham visit Anfield on Sat 19 Dec.",
+          "tag": "Fixture",
+          "title": "Carabao Cup quarter-final v Bournemouth confirmed",
+          "summary": "Wed 16 Dec, 20:00 GMT at Anfield (04:00 HKT Thursday), live on ITV and Sky Sports. Tottenham visit Anfield on Sat 19 Dec.",
           "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/matches/mens-team/fixtures",
-          "date": "2026-12-12"
+          "url": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details",
+          "date": "2026-12-13"
         }
       ]
     },
@@ -145,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.",
-      "author": "Seneca",
-      "source_work": "Letters to Lucilius, 104",
-      "apply": "The ISO 19650 rollout looks hard because nobody has started it. Book the first 30-minute session on Monday."
+      "quote": "There is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things.",
+      "author": "Niccolò Machiavelli",
+      "source_work": "The Prince, ch. 6",
+      "apply": "The AI-agent pilot will meet resistance from people who are fine with the current process. Win one project team first, then scale."
     },
     {
-      "quote": "A wise man proportions his belief to the evidence.",
-      "author": "David Hume",
-      "source_work": "An Enquiry Concerning Human Understanding, §10",
-      "apply": "Before you report the clash count as 'resolved', check how many fixes were actually rerun in Navisworks."
+      "quote": "He who knows only his own side of the case knows little of that.",
+      "author": "John Stuart Mill",
+      "source_work": "On Liberty, ch. 2",
+      "apply": "Before pushing a new modelling standard, ask the subcontractor's modeller what it costs them."
     },
     {
-      "quote": "No man's knowledge here can go beyond his experience.",
-      "author": "John Locke",
-      "source_work": "An Essay Concerning Human Understanding, II.i.19",
-      "apply": "Ask the site engineer who installed it, not the model, when the as-built and the drawing disagree."
+      "quote": "Plurality should never be posited without necessity.",
+      "author": "William of Ockham",
+      "source_work": "Quaestiones in IV libros Sententiarum",
+      "apply": "Three CDEs and two issue trackers on one job is not robustness, it's noise. Kill one."
     }
   ]
 }
