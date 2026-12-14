@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:55:00Z",
+  "generated_at": "2026-12-14T22:55:00Z",
   "bim": [
     {
       "category": "Digital twin",
@@ -82,28 +82,36 @@
       },
       "news": [
         {
+          "tag": "Preview",
+          "title": "Bournemouth arrive in form for Wednesday's quarter-final",
+          "summary": "Bournemouth beat Aston Villa 3–0 in the last round; Adli and ex-Red Ben Doak are the threats. Liverpool have won 1, drawn 2 and lost 2 of their last five. Iraola speaks to the media on Tuesday.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-bournemouth-carabao-cup-press-conference",
+          "date": "2026-12-14"
+        },
+        {
+          "tag": "Injury",
+          "title": "Gravenberch, Ekitike and Leoni reported out (unconfirmed)",
+          "summary": "One preview lists all three as unavailable through injury; the club hasn't published a team update yet.",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/football/liverpool-vs-bournemouth-preview-carabao-cup-202612",
+          "date": "2026-12-14"
+        },
+        {
+          "tag": "Comment",
+          "title": "Gerrard urges Iraola to go full strength",
+          "summary": "Gerrard argues the Carabao Cup is Liverpool's best route to silverware this season.",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/gerrard-personal-andoni-iraola-liverpool-35055784",
+          "date": "2026-12-14"
+        },
+        {
           "tag": "Result",
           "title": "Anfield boos after 0–0 with Leeds",
           "summary": "Three games without a win in all competitions. Trafford saved late from Wirtz; Isak, Gakpo and Szoboszlai missed chances, and Calvert-Lewin headed wide from six yards. Liverpool stay 3rd; Leeds drop to 6th.",
           "source": "Sky Sports",
           "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
           "date": "2026-12-12"
-        },
-        {
-          "tag": "Report",
-          "title": "Club match report: Anfield draw with Leeds",
-          "summary": "The club's own report on the goalless draw.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/match-report-liverpool-0-0-leeds-united-premier-league",
-          "date": "2026-12-12"
-        },
-        {
-          "tag": "Fixture",
-          "title": "Carabao Cup quarter-final v Bournemouth confirmed",
-          "summary": "Wed 16 Dec, 20:00 GMT at Anfield (04:00 HKT Thursday), live on ITV and Sky Sports. Tottenham visit Anfield on Sat 19 Dec.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/liverpool-bournemouth-carabao-cup-quarter-final-fixture-details",
-          "date": "2026-12-13"
         }
       ]
     },
@@ -116,6 +124,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Cup",
+          "title": "AGF into the cup semi-finals",
+          "summary": "A comfortable home win over 2nd-division Brabrand IF in the quarter-final on Sun 13 Dec (exact score unconfirmed). The semi-finals are played next year.",
+          "source": "Stiften",
+          "url": "https://stiften.dk/agf",
+          "date": "2026-12-13"
+        },
         {
           "tag": "Result",
           "title": "Bogere rescues a point deep in stoppage time",
@@ -131,36 +147,28 @@
           "source": "KSDH",
           "url": "https://ksdh.dk/nyheder/agf-randers-fc-james-bogere-redder-point-med-kampens-sidste-spark/",
           "date": "2026-12-05"
-        },
-        {
-          "tag": "Club",
-          "title": "Superliga year over: winter break until February",
-          "summary": "The 2–2 with Randers on 5 Dec was AGF's last Superliga match of 2026. League play resumes in mid-February.",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/superliga-aret-slutter-med-lokalopgor-i-vejlby",
-          "date": "2026-12-05"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "There is nothing more difficult to take in hand, more perilous to conduct, or more uncertain in its success, than to take the lead in the introduction of a new order of things.",
-      "author": "Niccolò Machiavelli",
-      "source_work": "The Prince, ch. 6",
-      "apply": "The AI-agent pilot will meet resistance from people who are fine with the current process. Win one project team first, then scale."
+      "quote": "The beginnings of all things are small.",
+      "author": "Cicero",
+      "source_work": "De Finibus, V.58",
+      "apply": "Don't wait for a company-wide AI rollout. One automated QA check on one live model is a start."
     },
     {
-      "quote": "He who knows only his own side of the case knows little of that.",
-      "author": "John Stuart Mill",
-      "source_work": "On Liberty, ch. 2",
-      "apply": "Before pushing a new modelling standard, ask the subcontractor's modeller what it costs them."
+      "quote": "It is not so much our friends' help that helps us as the confidence of their help.",
+      "author": "Epicurus",
+      "source_work": "Vatican Sayings, 34",
+      "apply": "Tell your coordinators you'll back their call on a clash in front of the PM. Then do it."
     },
     {
-      "quote": "Plurality should never be posited without necessity.",
-      "author": "William of Ockham",
-      "source_work": "Quaestiones in IV libros Sententiarum",
-      "apply": "Three CDEs and two issue trackers on one job is not robustness, it's noise. Kill one."
+      "quote": "Talent hits a target no one else can hit; genius hits a target no one else can see.",
+      "author": "Arthur Schopenhauer",
+      "source_work": "The World as Will and Representation, vol. 2, ch. 31",
+      "apply": "Everyone sees the clashes. Look for the target nobody has named yet: which data will facilities management actually use?"
     }
   ]
 }
