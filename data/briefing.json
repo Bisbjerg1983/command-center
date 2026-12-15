@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:55:00Z",
+  "generated_at": "2026-12-15T22:55:00Z",
   "bim": [
     {
       "category": "Digital twin",
@@ -56,14 +56,6 @@
       "source": "Investing.com",
       "url": "https://www.investing.com/news/transcripts/autodesk-at-barclays-tech-conference-ai-push-and-growth-plan-93CH-5077627",
       "date": "2026-12-09"
-    },
-    {
-      "category": "Industry",
-      "title": "Malaysia's PWD completes 14 BIM labs nationwide",
-      "summary": "Malaysia's Public Works Department finished 14 BIM labs (RM40.26m) as training and facilitation centres to cut design errors and extra costs — a signal of public-sector BIM push in the region.",
-      "source": "New Straits Times",
-      "url": "https://nst.com.my/news/nation/2026/12/1594086/pwd-completes-14-bim-labs-cut-design-errors-extra-costs",
-      "date": "2026-12-07"
     }
   ],
   "football": {
@@ -82,20 +74,20 @@
       },
       "news": [
         {
-          "tag": "Preview",
-          "title": "Bournemouth arrive in form for Wednesday's quarter-final",
-          "summary": "Bournemouth beat Aston Villa 3–0 in the last round; Adli and ex-Red Ben Doak are the threats. Liverpool have won 1, drawn 2 and lost 2 of their last five. Iraola speaks to the media on Tuesday.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/watch-andoni-iraola-pre-bournemouth-carabao-cup-press-conference",
-          "date": "2026-12-14"
+          "tag": "Injury",
+          "title": "Van Dijk, Gravenberch and Endo out of Bournemouth tie",
+          "summary": "Iraola confirmed Van Dijk and Gravenberch are out again, and Endo has a muscle problem. He wants to balance winning with rotation: 'you can smell a semi-final'.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/van-dijk-gravenberch-bournemouth-quarter-142731598.html",
+          "date": "2026-12-15"
         },
         {
-          "tag": "Injury",
-          "title": "Gravenberch, Ekitike and Leoni reported out (unconfirmed)",
-          "summary": "One preview lists all three as unavailable through injury; the club hasn't published a team update yet.",
-          "source": "Khel Now",
-          "url": "https://khelnow.com/football/liverpool-vs-bournemouth-preview-carabao-cup-202612",
-          "date": "2026-12-14"
+          "tag": "Press",
+          "title": "Iraola: a 'special' tie against his old club",
+          "summary": "Iraola spoke about the opportunity the cup offers after three games without a win. Isak could be rested.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth",
+          "date": "2026-12-15"
         },
         {
           "tag": "Comment",
@@ -104,41 +96,25 @@
           "source": "Liverpool.com",
           "url": "https://www.liverpool.com/liverpool-fc-news/features/gerrard-personal-andoni-iraola-liverpool-35055784",
           "date": "2026-12-14"
-        },
-        {
-          "tag": "Result",
-          "title": "Anfield boos after 0–0 with Leeds",
-          "summary": "Three games without a win in all competitions. Trafford saved late from Wirtz; Isak, Gakpo and Szoboszlai missed chances, and Calvert-Lewin headed wide from six yards. Liverpool stay 3rd; Leeds drop to 6th.",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
-          "date": "2026-12-12"
         }
       ]
     },
     "agf": {
       "last": {
-        "opponent": "Randers FC (H)",
-        "score": "2–2 D",
-        "competition": "Superliga",
-        "date": "2026-12-05"
+        "opponent": "Brabrand IF (H)",
+        "score": "4–0 W",
+        "competition": "Pokalen QF, 2nd leg (agg 6–2)",
+        "date": "2026-12-13"
       },
       "next": null,
       "news": [
         {
           "tag": "Cup",
-          "title": "AGF into the cup semi-finals",
-          "summary": "A comfortable home win over 2nd-division Brabrand IF in the quarter-final on Sun 13 Dec (exact score unconfirmed). The semi-finals are played next year.",
-          "source": "Stiften",
-          "url": "https://stiften.dk/agf",
+          "title": "AGF beat Brabrand 4–0 and reach the cup semi-finals",
+          "summary": "Arnstad scored twice (42', 50'), then Carstensen (68') and Emmery (76'). 6–2 on aggregate after a 2–2 first leg. Semi-finals in February and March. (Correction: yesterday's item said the score was unconfirmed and missed that the tie had two legs.)",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder/2026/december/videre-i-pokalen-efter-sejr-i-lokalopgor",
           "date": "2026-12-13"
-        },
-        {
-          "tag": "Result",
-          "title": "Bogere rescues a point deep in stoppage time",
-          "summary": "Randers led 2–0 through Sjølstad and Themsen. Tchamche pulled one back and James Bogere equalised in the 95th minute. Coach Jakob Poulsen was frustrated after AGF dominated but conceded on the counter.",
-          "source": "TV 2 Sport",
-          "url": "https://sport.tv2.dk/live/fodbold/2026-12-05-agf-redder-point-efter-vild-afslutning",
-          "date": "2026-12-05"
         },
         {
           "tag": "Preview",
@@ -153,22 +129,22 @@
   },
   "think": [
     {
-      "quote": "The beginnings of all things are small.",
-      "author": "Cicero",
-      "source_work": "De Finibus, V.58",
-      "apply": "Don't wait for a company-wide AI rollout. One automated QA check on one live model is a start."
+      "quote": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
+      "author": "Johann Wolfgang von Goethe",
+      "source_work": "Wilhelm Meister's Journeyman Years",
+      "apply": "You've read a month of AI-in-BIM news. Pick one item and trial it on a live model before New Year."
     },
     {
-      "quote": "It is not so much our friends' help that helps us as the confidence of their help.",
-      "author": "Epicurus",
-      "source_work": "Vatican Sayings, 34",
-      "apply": "Tell your coordinators you'll back their call on a clash in front of the PM. Then do it."
+      "quote": "The fundamental cause of the trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt.",
+      "author": "Bertrand Russell",
+      "source_work": "The Triumph of Stupidity, 1933",
+      "apply": "In meetings, the loudest certainty about a model's status is not evidence. Ask for the clash report."
     },
     {
-      "quote": "Talent hits a target no one else can hit; genius hits a target no one else can see.",
-      "author": "Arthur Schopenhauer",
-      "source_work": "The World as Will and Representation, vol. 2, ch. 31",
-      "apply": "Everyone sees the clashes. Look for the target nobody has named yet: which data will facilities management actually use?"
+      "quote": "Our knowledge can only be finite, while our ignorance must necessarily be infinite.",
+      "author": "Karl Popper",
+      "source_work": "Conjectures and Refutations, Introduction",
+      "apply": "Write a 'known unknowns' list into the BEP: what the model does not tell you, and who owns finding out."
     }
   ]
 }
