@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:55:00Z",
+  "generated_at": "2026-12-16T22:55:00Z",
   "bim": [
     {
       "category": "Digital twin",
@@ -61,41 +61,41 @@
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "Leeds United (H)",
-        "score": "0–0 D",
-        "competition": "Premier League",
-        "date": "2026-12-12"
+        "opponent": "AFC Bournemouth (H)",
+        "score": "4–2 W",
+        "competition": "Carabao Cup QF",
+        "date": "2026-12-16"
       },
       "next": {
-        "opponent": "AFC Bournemouth (H)",
-        "kickoff_utc": "2026-12-16T20:00:00Z",
-        "competition": "Carabao Cup QF",
+        "opponent": "Tottenham Hotspur (H)",
+        "kickoff_utc": "2026-12-19T17:30:00Z",
+        "competition": "Premier League",
         "venue": "Home"
       },
       "news": [
         {
+          "tag": "Result",
+          "title": "Liverpool into the Carabao Cup semi-finals",
+          "summary": "4–2 over Bournemouth: two from Victor Muñoz, plus McConnell and Nyoni. Liverpool led 4–0 before the hour, then Diakité and Adli made it nervy. It ends a three-game winless run.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
+          "date": "2026-12-16"
+        },
+        {
+          "tag": "Fixture",
+          "title": "Spurs at Anfield on Saturday",
+          "summary": "17:30 UK on Sat 19 Dec, which is 01:30 HKT Sunday. Live on Sky Sports.",
+          "source": "TV Guide",
+          "url": "https://www.tvguide.co.uk/sport/football/fixtures/liverpool-vs-tottenham-hotspur-20261219-3becee2bc4",
+          "date": "2026-12-16"
+        },
+        {
           "tag": "Injury",
-          "title": "Van Dijk, Gravenberch and Endo out of Bournemouth tie",
-          "summary": "Iraola confirmed Van Dijk and Gravenberch are out again, and Endo has a muscle problem. He wants to balance winning with rotation: 'you can smell a semi-final'.",
+          "title": "Van Dijk, Gravenberch and Endo still out",
+          "summary": "All three missed the quarter-final. No update yet for Spurs.",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/soccer/articles/van-dijk-gravenberch-bournemouth-quarter-142731598.html",
           "date": "2026-12-15"
-        },
-        {
-          "tag": "Press",
-          "title": "Iraola: a 'special' tie against his old club",
-          "summary": "Iraola spoke about the opportunity the cup offers after three games without a win. Isak could be rested.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-carabao-cup-afc-bournemouth",
-          "date": "2026-12-15"
-        },
-        {
-          "tag": "Comment",
-          "title": "Gerrard urges Iraola to go full strength",
-          "summary": "Gerrard argues the Carabao Cup is Liverpool's best route to silverware this season.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/gerrard-personal-andoni-iraola-liverpool-35055784",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -108,6 +108,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Cup",
+          "title": "Brøndby in the cup semi-final, AGF at home first",
+          "summary": "The draw put AGF against Brøndby; Lyngby face Midtjylland. Legs in February (week 6) and early March. AGF's last cup title came in 1996, against Brøndby.",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder/2026/december/brondby-if-venter-i-pokalsemifinalen",
+          "date": "2026-12-14"
+        },
         {
           "tag": "Cup",
           "title": "AGF beat Brabrand 4–0 and reach the cup semi-finals",
@@ -129,22 +137,22 @@
   },
   "think": [
     {
-      "quote": "Knowing is not enough; we must apply. Willing is not enough; we must do.",
-      "author": "Johann Wolfgang von Goethe",
-      "source_work": "Wilhelm Meister's Journeyman Years",
-      "apply": "You've read a month of AI-in-BIM news. Pick one item and trial it on a live model before New Year."
+      "quote": "Life is short, the art long, opportunity fleeting, experiment treacherous, judgment difficult.",
+      "author": "Hippocrates",
+      "source_work": "Aphorisms, I.1",
+      "apply": "Try the new AI tool on a small, recoverable job. Judge it on evidence, not the demo."
     },
     {
-      "quote": "The fundamental cause of the trouble is that in the modern world the stupid are cocksure while the intelligent are full of doubt.",
-      "author": "Bertrand Russell",
-      "source_work": "The Triumph of Stupidity, 1933",
-      "apply": "In meetings, the loudest certainty about a model's status is not evidence. Ask for the clash report."
+      "quote": "The best is the enemy of the good.",
+      "author": "Voltaire",
+      "source_work": "La Bégueule, 1772",
+      "apply": "Issue the LOD 300 model on time with known gaps listed. Don't hold it for a perfect LOD 350."
     },
     {
-      "quote": "Our knowledge can only be finite, while our ignorance must necessarily be infinite.",
-      "author": "Karl Popper",
-      "source_work": "Conjectures and Refutations, Introduction",
-      "apply": "Write a 'known unknowns' list into the BEP: what the model does not tell you, and who owns finding out."
+      "quote": "Real generosity toward the future lies in giving all to the present.",
+      "author": "Albert Camus",
+      "source_work": "The Rebel, 1951",
+      "apply": "Today's clean handover data is worth more than next year's digital-twin roadmap."
     }
   ]
 }
