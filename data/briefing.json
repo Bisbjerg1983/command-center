@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-16T22:55:00Z",
+  "generated_at": "2026-12-17T22:55:00Z",
   "bim": [
+    {
+      "category": "Policy",
+      "title": "Japan weighs mandatory BIM and AI on big public projects",
+      "summary": "A government council is considering a phased requirement for BIM and AI-assisted construction management on publicly funded semiconductor and green-transition projects, starting at ¥30bn+ construction cost. Watch for similar thresholds in Hong Kong and the wider region.",
+      "source": "MediaNama",
+      "url": "https://world.medianama.com/japan-weighs-mandatory-ai-use-in-large-publicly-backed-construction-projects/",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Agents",
+      "title": "Trimble Dimensions: agentic AI 'completely transformative' for AEC",
+      "summary": "Experts at Trimble Dimensions 2026 in Las Vegas told Dezeen that AI agents will dramatically reshape architecture, engineering and construction workflows.",
+      "source": "Dezeen",
+      "url": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions/",
+      "date": "2026-12-17"
+    },
     {
       "category": "Digital twin",
       "title": "Twinit adds governance for AI-built asset apps; Haskoning signs on",
@@ -48,14 +64,6 @@
       "source": "PR Newswire",
       "url": "https://prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html",
       "date": "2026-12-09"
-    },
-    {
-      "category": "Industry",
-      "title": "Autodesk: AI embedded across platforms, not sold separately",
-      "summary": "At a Barclays tech conference Autodesk said AI is built into its platforms rather than a separate product, with around 300 people working on generative AI for the physical world. Expect AI features to arrive inside existing licences rather than as add-ons.",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/news/transcripts/autodesk-at-barclays-tech-conference-ai-push-and-growth-plan-93CH-5077627",
-      "date": "2026-12-09"
     }
   ],
   "football": {
@@ -73,6 +81,14 @@
         "venue": "Home"
       },
       "news": [
+        {
+          "tag": "Cup",
+          "title": "Crystal Palace in the Carabao Cup semi-final",
+          "summary": "Liverpool host the first leg (week of 11 Jan); the second leg is the week of 1 Feb. Everton face holders Man City in the other tie.",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semi-final-draw-35071948",
+          "date": "2026-12-17"
+        },
         {
           "tag": "Result",
           "title": "Liverpool into the Carabao Cup semi-finals",
@@ -101,13 +117,29 @@
     },
     "agf": {
       "last": {
-        "opponent": "Brabrand IF (H)",
-        "score": "4–0 W",
-        "competition": "Pokalen QF, 2nd leg (agg 6–2)",
-        "date": "2026-12-13"
+        "opponent": "Inter Club d'Escaldes (A)",
+        "score": "0–0 D",
+        "competition": "Conference League",
+        "date": "2026-12-17"
       },
       "next": null,
       "news": [
+        {
+          "tag": "Europe",
+          "title": "AGF draw in Andorra, finish 18th in the league phase",
+          "summary": "A 0–0 at Inter d'Escaldes in the final Conference League league-phase game. Jesper Hansen, Tingager, Yakob and Serra were out injured. Poulsen hopes to avoid Danish clubs in the next draw.",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder/2026/december/deler-i-arets-sidste-kamp",
+          "date": "2026-12-17"
+        },
+        {
+          "tag": "Club",
+          "title": "Andelskassen extends sponsorship to 2035",
+          "summary": "The strategic partnership is extended by another three years.",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder/2026/december/sammen-om-aarhus-agf-og-andelskassen-i-historisk-forlaengelse",
+          "date": "2026-12-17"
+        },
         {
           "tag": "Cup",
           "title": "Brøndby in the cup semi-final, AGF at home first",
@@ -115,44 +147,28 @@
           "source": "AGF",
           "url": "https://agf.dk/nyheder/2026/december/brondby-if-venter-i-pokalsemifinalen",
           "date": "2026-12-14"
-        },
-        {
-          "tag": "Cup",
-          "title": "AGF beat Brabrand 4–0 and reach the cup semi-finals",
-          "summary": "Arnstad scored twice (42', 50'), then Carstensen (68') and Emmery (76'). 6–2 on aggregate after a 2–2 first leg. Semi-finals in February and March. (Correction: yesterday's item said the score was unconfirmed and missed that the tie had two legs.)",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/videre-i-pokalen-efter-sejr-i-lokalopgor",
-          "date": "2026-12-13"
-        },
-        {
-          "tag": "Preview",
-          "title": "Last Superliga match of the year — winter break next",
-          "summary": "The Randers game was billed as AGF's final Superliga match of 2026; the league resumes after the winter break.",
-          "source": "KSDH",
-          "url": "https://ksdh.dk/nyheder/agf-randers-fc-james-bogere-redder-point-med-kampens-sidste-spark/",
-          "date": "2026-12-05"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "Life is short, the art long, opportunity fleeting, experiment treacherous, judgment difficult.",
-      "author": "Hippocrates",
-      "source_work": "Aphorisms, I.1",
-      "apply": "Try the new AI tool on a small, recoverable job. Judge it on evidence, not the demo."
+      "quote": "The beginning is the most important part of the work.",
+      "author": "Plato",
+      "source_work": "Republic, 377a",
+      "apply": "Get the BEP and naming convention right at kick-off on the next job. Fixing them mid-project costs ten times as much."
     },
     {
-      "quote": "The best is the enemy of the good.",
-      "author": "Voltaire",
-      "source_work": "La Bégueule, 1772",
-      "apply": "Issue the LOD 300 model on time with known gaps listed. Don't hold it for a perfect LOD 350."
+      "quote": "The owl of Minerva spreads its wings only with the falling of the dusk.",
+      "author": "G. W. F. Hegel",
+      "source_work": "Philosophy of Right, Preface",
+      "apply": "Lessons learned at handover come too late. Run a 30-minute lessons review at each design stage gate."
     },
     {
-      "quote": "Real generosity toward the future lies in giving all to the present.",
-      "author": "Albert Camus",
-      "source_work": "The Rebel, 1951",
-      "apply": "Today's clean handover data is worth more than next year's digital-twin roadmap."
+      "quote": "Dripping water hollows out stone.",
+      "author": "Ovid",
+      "source_work": "Epistulae ex Ponto, IV.10.5",
+      "apply": "Data quality isn't fixed with one big audit. One small automated check a week does more."
     }
   ]
 }
