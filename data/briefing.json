@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:55:00Z",
+  "generated_at": "2026-12-18T22:55:00Z",
   "bim": [
     {
       "category": "Policy",
@@ -82,6 +82,22 @@
       },
       "news": [
         {
+          "tag": "Injury",
+          "title": "Van Dijk 'difficult' for Spurs, but not ruled out",
+          "summary": "Iraola: 'I wouldn't say definitely no.' Van Dijk has missed three games with a swollen knee. Gravenberch, Bradley, Ekitike and Endo are out. Araujo will partner Jacquet or Gomez.",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/iraola-makes-difficult-van-dijk-injury-admission-before-liverpool-spurs_611463.html",
+          "date": "2026-12-18"
+        },
+        {
+          "tag": "Preview",
+          "title": "Iraola wants to press Spurs high",
+          "summary": "No sitting deep: Liverpool will press as they did in the earlier cup meeting. Iraola also backed Isak despite his poor form. Kick-off is 17:30 UK, 01:30 HKT Sunday.",
+          "source": "Flashscore",
+          "url": "https://www.flashscoreusa.com/news/iraola-admits-van-dijk-doubtful-for-tottenham-clash-and-backs-isak-after-poor-form/tEUoK0M9/",
+          "date": "2026-12-18"
+        },
+        {
           "tag": "Cup",
           "title": "Crystal Palace in the Carabao Cup semi-final",
           "summary": "Liverpool host the first leg (week of 11 Jan); the second leg is the week of 1 Feb. Everton face holders Man City in the other tie.",
@@ -96,22 +112,6 @@
           "source": "Sky Sports",
           "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
           "date": "2026-12-16"
-        },
-        {
-          "tag": "Fixture",
-          "title": "Spurs at Anfield on Saturday",
-          "summary": "17:30 UK on Sat 19 Dec, which is 01:30 HKT Sunday. Live on Sky Sports.",
-          "source": "TV Guide",
-          "url": "https://www.tvguide.co.uk/sport/football/fixtures/liverpool-vs-tottenham-hotspur-20261219-3becee2bc4",
-          "date": "2026-12-16"
-        },
-        {
-          "tag": "Injury",
-          "title": "Van Dijk, Gravenberch and Endo still out",
-          "summary": "All three missed the quarter-final. No update yet for Spurs.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/van-dijk-gravenberch-bournemouth-quarter-142731598.html",
-          "date": "2026-12-15"
         }
       ]
     },
@@ -124,6 +124,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Europe",
+          "title": "Brann or Craiova likely in the Conference League play-off",
+          "summary": "As 18th in the league phase, AGF are unseeded and are likely to face SK Brann or Universitatea Craiova. AGF are at home first on 18 Feb, then away on 25 Feb 2027. The draw is reported for 15 Jan (unconfirmed).",
+          "source": "TV 2 Sport",
+          "url": "https://sport.tv2.dk/fodbold/2026-12-17-hvem-kan-de-danske-hold-moede-her-er-overblikket",
+          "date": "2026-12-17"
+        },
         {
           "tag": "Europe",
           "title": "AGF draw in Andorra, finish 18th in the league phase",
@@ -139,36 +147,28 @@
           "source": "AGF",
           "url": "https://agf.dk/nyheder/2026/december/sammen-om-aarhus-agf-og-andelskassen-i-historisk-forlaengelse",
           "date": "2026-12-17"
-        },
-        {
-          "tag": "Cup",
-          "title": "Brøndby in the cup semi-final, AGF at home first",
-          "summary": "The draw put AGF against Brøndby; Lyngby face Midtjylland. Legs in February (week 6) and early March. AGF's last cup title came in 1996, against Brøndby.",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/brondby-if-venter-i-pokalsemifinalen",
-          "date": "2026-12-14"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "The beginning is the most important part of the work.",
-      "author": "Plato",
-      "source_work": "Republic, 377a",
-      "apply": "Get the BEP and naming convention right at kick-off on the next job. Fixing them mid-project costs ten times as much."
+      "quote": "Civilization advances by extending the number of important operations which we can perform without thinking about them.",
+      "author": "Alfred North Whitehead",
+      "source_work": "An Introduction to Mathematics, 1911",
+      "apply": "Every manual check you automate in Dynamo or with an AI agent frees a coordinator's head for the judgment calls."
     },
     {
-      "quote": "The owl of Minerva spreads its wings only with the falling of the dusk.",
-      "author": "G. W. F. Hegel",
-      "source_work": "Philosophy of Right, Preface",
-      "apply": "Lessons learned at handover come too late. Run a 30-minute lessons review at each design stage gate."
+      "quote": "Our life is frittered away by detail. Simplify, simplify.",
+      "author": "Henry David Thoreau",
+      "source_work": "Walden, ch. 2",
+      "apply": "Count the parameters in your shared parameter file. Delete the ones no schedule uses."
     },
     {
-      "quote": "Dripping water hollows out stone.",
-      "author": "Ovid",
-      "source_work": "Epistulae ex Ponto, IV.10.5",
-      "apply": "Data quality isn't fixed with one big audit. One small automated check a week does more."
+      "quote": "The reward of a thing well done is to have done it.",
+      "author": "Ralph Waldo Emerson",
+      "source_work": "New England Reformers, 1844",
+      "apply": "A clean federated model at handover rarely gets thanked. Do it right anyway: it's what your reputation is built on."
     }
   ]
 }
