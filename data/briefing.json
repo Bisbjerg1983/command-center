@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:55:00Z",
+  "generated_at": "2026-12-19T22:55:00Z",
   "bim": [
     {
       "category": "Policy",
@@ -69,33 +69,33 @@
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "AFC Bournemouth (H)",
-        "score": "4–2 W",
-        "competition": "Carabao Cup QF",
-        "date": "2026-12-16"
+        "opponent": "Tottenham Hotspur (H)",
+        "score": "2–1 W",
+        "competition": "Premier League",
+        "date": "2026-12-19"
       },
       "next": {
-        "opponent": "Tottenham Hotspur (H)",
-        "kickoff_utc": "2026-12-19T17:30:00Z",
+        "opponent": "Hull City (A)",
+        "kickoff_utc": "2026-12-26T17:30:00Z",
         "competition": "Premier League",
-        "venue": "Home"
+        "venue": "Away"
       },
       "news": [
         {
-          "tag": "Injury",
-          "title": "Van Dijk 'difficult' for Spurs, but not ruled out",
-          "summary": "Iraola: 'I wouldn't say definitely no.' Van Dijk has missed three games with a swollen knee. Gravenberch, Bradley, Ekitike and Endo are out. Araujo will partner Jacquet or Gomez.",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/iraola-makes-difficult-van-dijk-injury-admission-before-liverpool-spurs_611463.html",
-          "date": "2026-12-18"
+          "tag": "Result",
+          "title": "Gakpo double sinks Spurs; Liverpool up to 3rd",
+          "summary": "Gakpo scored at 37' and headed the winner at 83' after Maddison's 55' equaliser. Liverpool have 29 points, five behind leaders Arsenal. Spurs have gone 16 league games without a win at Anfield.",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+          "date": "2026-12-19"
         },
         {
-          "tag": "Preview",
-          "title": "Iraola wants to press Spurs high",
-          "summary": "No sitting deep: Liverpool will press as they did in the earlier cup meeting. Iraola also backed Isak despite his poor form. Kick-off is 17:30 UK, 01:30 HKT Sunday.",
-          "source": "Flashscore",
-          "url": "https://www.flashscoreusa.com/news/iraola-admits-van-dijk-doubtful-for-tottenham-clash-and-backs-isak-after-poor-form/tEUoK0M9/",
-          "date": "2026-12-18"
+          "tag": "Fixtures",
+          "title": "Boxing Day at Hull, then Villa away",
+          "summary": "Hull City (A) on Sat 26 Dec at 17:30 UK, which is 01:30 HKT Sunday. Aston Villa (A) on Wed 30 Dec at 20:15 UK, 04:15 HKT Thursday.",
+          "source": "Dragon Football",
+          "url": "https://dragonfootball.co.uk/premier-league/premier-league-boxing-day-fixtures-2026-tv-kick-off-times/",
+          "date": "2026-12-19"
         },
         {
           "tag": "Cup",
@@ -104,14 +104,6 @@
           "source": "Liverpool.com",
           "url": "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semi-final-draw-35071948",
           "date": "2026-12-17"
-        },
-        {
-          "tag": "Result",
-          "title": "Liverpool into the Carabao Cup semi-finals",
-          "summary": "4–2 over Bournemouth: two from Victor Muñoz, plus McConnell and Nyoni. Liverpool led 4–0 before the hour, then Diakité and Adli made it nervy. It ends a three-game winless run.",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/liverpool-vs-bournemouth/report/579050",
-          "date": "2026-12-16"
         }
       ]
     },
@@ -153,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "Civilization advances by extending the number of important operations which we can perform without thinking about them.",
-      "author": "Alfred North Whitehead",
-      "source_work": "An Introduction to Mathematics, 1911",
-      "apply": "Every manual check you automate in Dynamo or with an AI agent frees a coordinator's head for the judgment calls."
+      "quote": "I cannot say whether things will get better if we change; what I can say is they must change if they are to get better.",
+      "author": "Georg Christoph Lichtenberg",
+      "source_work": "Waste Books (Sudelbücher)",
+      "apply": "Use the Christmas lull to pilot one workflow change on a single project, so January starts with evidence."
     },
     {
-      "quote": "Our life is frittered away by detail. Simplify, simplify.",
-      "author": "Henry David Thoreau",
-      "source_work": "Walden, ch. 2",
-      "apply": "Count the parameters in your shared parameter file. Delete the ones no schedule uses."
+      "quote": "Leisure is the mother of philosophy.",
+      "author": "Thomas Hobbes",
+      "source_work": "Leviathan, ch. 46",
+      "apply": "Block two hours this week with no meetings to think about 2027's BIM strategy. Strategy doesn't happen between clash reports."
     },
     {
-      "quote": "The reward of a thing well done is to have done it.",
-      "author": "Ralph Waldo Emerson",
-      "source_work": "New England Reformers, 1844",
-      "apply": "A clean federated model at handover rarely gets thanked. Do it right anyway: it's what your reputation is built on."
+      "quote": "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.",
+      "author": "Antoine de Saint-Exupéry",
+      "source_work": "Wind, Sand and Stars, ch. 3",
+      "apply": "Cut your monthly BIM report to the three numbers the project director actually acts on."
     }
   ]
 }
