@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:55:00Z",
+  "generated_at": "2026-12-20T22:55:00Z",
   "bim": [
     {
       "category": "Policy",
@@ -98,12 +98,20 @@
           "date": "2026-12-19"
         },
         {
-          "tag": "Cup",
-          "title": "Crystal Palace in the Carabao Cup semi-final",
-          "summary": "Liverpool host the first leg (week of 11 Jan); the second leg is the week of 1 Feb. Everton face holders Man City in the other tie.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semi-final-draw-35071948",
-          "date": "2026-12-17"
+          "tag": "Team news",
+          "title": "Van Dijk could return at Hull; Araujo suspended",
+          "summary": "Van Dijk has missed three games with a knee problem and may be back for Boxing Day. Araujo is suspended for the Hull game, which leaves centre-back thin.",
+          "source": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/team/liverpool/daily/sunday-liverpool-daily-news-20261220/",
+          "date": "2026-12-20"
+        },
+        {
+          "tag": "Transfers",
+          "title": "January rumours: Lamine Camara and Endrick (unconfirmed)",
+          "summary": "Reports say Liverpool have contacted Lamine Camara's camp and made a fresh approach for an Endrick loan from Real Madrid. Nothing is agreed.",
+          "source": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/team/liverpool/daily/sunday-liverpool-daily-news-20261220/",
+          "date": "2026-12-20"
         }
       ]
     },
@@ -145,22 +153,22 @@
   },
   "think": [
     {
-      "quote": "I cannot say whether things will get better if we change; what I can say is they must change if they are to get better.",
-      "author": "Georg Christoph Lichtenberg",
-      "source_work": "Waste Books (Sudelbücher)",
-      "apply": "Use the Christmas lull to pilot one workflow change on a single project, so January starts with evidence."
+      "quote": "A problem well put is half solved.",
+      "author": "John Dewey",
+      "source_work": "Logic: The Theory of Inquiry, 1938",
+      "apply": "Before the next coordination meeting, rewrite the top 3 issues as one-sentence problem statements with an owner."
     },
     {
-      "quote": "Leisure is the mother of philosophy.",
-      "author": "Thomas Hobbes",
-      "source_work": "Leviathan, ch. 46",
-      "apply": "Block two hours this week with no meetings to think about 2027's BIM strategy. Strategy doesn't happen between clash reports."
+      "quote": "The art of being wise is the art of knowing what to overlook.",
+      "author": "William James",
+      "source_work": "The Principles of Psychology, ch. 22",
+      "apply": "Filter the clash report: hide soft clashes under 25 mm and let the team chase what actually blocks installation."
     },
     {
-      "quote": "Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away.",
-      "author": "Antoine de Saint-Exupéry",
-      "source_work": "Wind, Sand and Stars, ch. 3",
-      "apply": "Cut your monthly BIM report to the three numbers the project director actually acts on."
+      "quote": "Make haste slowly.",
+      "author": "Augustus (as recorded by Suetonius)",
+      "source_work": "Suetonius, Life of Augustus, 25",
+      "apply": "Roll out the AI tool on one project before New Year, not all of them. Speed comes from not having to undo it."
     }
   ]
 }
