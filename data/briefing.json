@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:55:00Z",
+  "generated_at": "2026-12-21T22:55:00Z",
   "bim": [
     {
       "category": "Policy",
@@ -99,11 +99,11 @@
         },
         {
           "tag": "Team news",
-          "title": "Van Dijk could return at Hull; Araujo suspended",
-          "summary": "Van Dijk has missed three games with a knee problem and may be back for Boxing Day. Araujo is suspended for the Hull game, which leaves centre-back thin.",
-          "source": "LiveScore",
-          "url": "https://www.livescore.com/en/news/football/team/liverpool/daily/sunday-liverpool-daily-news-20261220/",
-          "date": "2026-12-20"
+          "title": "Iraola targets Boxing Day return for Van Dijk",
+          "summary": "Iraola hopes the captain is back at Hull after three games out with a knee problem, but hasn't guaranteed it. With Araujo suspended, it matters. Gravenberch is still out.",
+          "source": "Sports Calendar",
+          "url": "https://sportscalendar.io/article/172932",
+          "date": "2026-12-21"
         },
         {
           "tag": "Transfers",
@@ -125,6 +125,14 @@
       "next": null,
       "news": [
         {
+          "tag": "Club",
+          "title": "Winter plan: back on 7 Jan, Faro camp, Viborg test",
+          "summary": "Training resumes 7 Jan. Friendlies v Viborg (16 Jan, 12:00) and AC Horsens (23 Jan). Training camp in Faro, Portugal, 26 Jan–6 Feb.",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder/2026/december/sadan-starter-det-nye-ar-i-agf",
+          "date": "2026-12-17"
+        },
+        {
           "tag": "Europe",
           "title": "Brann or Craiova likely in the Conference League play-off",
           "summary": "As 18th in the league phase, AGF are unseeded and are likely to face SK Brann or Universitatea Craiova. AGF are at home first on 18 Feb, then away on 25 Feb 2027. The draw is reported for 15 Jan (unconfirmed).",
@@ -139,36 +147,28 @@
           "source": "AGF",
           "url": "https://agf.dk/nyheder/2026/december/deler-i-arets-sidste-kamp",
           "date": "2026-12-17"
-        },
-        {
-          "tag": "Club",
-          "title": "Andelskassen extends sponsorship to 2035",
-          "summary": "The strategic partnership is extended by another three years.",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/sammen-om-aarhus-agf-og-andelskassen-i-historisk-forlaengelse",
-          "date": "2026-12-17"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "A problem well put is half solved.",
-      "author": "John Dewey",
-      "source_work": "Logic: The Theory of Inquiry, 1938",
-      "apply": "Before the next coordination meeting, rewrite the top 3 issues as one-sentence problem statements with an owner."
+      "quote": "Politics is a strong and slow boring of hard boards.",
+      "author": "Max Weber",
+      "source_work": "Politics as a Vocation, 1919",
+      "apply": "Getting ISO 19650 adopted across Leighton is board-boring, not a launch. Plan for 18 months of steady pressure."
     },
     {
-      "quote": "The art of being wise is the art of knowing what to overlook.",
-      "author": "William James",
-      "source_work": "The Principles of Psychology, ch. 22",
-      "apply": "Filter the clash report: hide soft clashes under 25 mm and let the team chase what actually blocks installation."
+      "quote": "If I have seen further it is by standing on the shoulders of giants.",
+      "author": "Isaac Newton",
+      "source_work": "Letter to Robert Hooke, 1675",
+      "apply": "Start from the best BEP and family library in the group, not a blank page. Credit whoever built it."
     },
     {
-      "quote": "Make haste slowly.",
-      "author": "Augustus (as recorded by Suetonius)",
-      "source_work": "Suetonius, Life of Augustus, 25",
-      "apply": "Roll out the AI tool on one project before New Year, not all of them. Speed comes from not having to undo it."
+      "quote": "Let us calculate, without further ado, to see who is right.",
+      "author": "Gottfried Wilhelm Leibniz",
+      "source_work": "The Art of Discovery, 1685",
+      "apply": "Settle the next 'model vs drawing' argument with data: run the comparison and show the numbers."
     }
   ]
 }
