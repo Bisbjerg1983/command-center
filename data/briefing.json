@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:55:00Z",
+  "generated_at": "2026-12-22T22:55:00Z",
   "bim": [
     {
       "category": "Policy",
@@ -106,12 +106,12 @@
           "date": "2026-12-21"
         },
         {
-          "tag": "Transfers",
-          "title": "January rumours: Lamine Camara and Endrick (unconfirmed)",
-          "summary": "Reports say Liverpool have contacted Lamine Camara's camp and made a fresh approach for an Endrick loan from Real Madrid. Nothing is agreed.",
-          "source": "LiveScore",
-          "url": "https://www.livescore.com/en/news/football/team/liverpool/daily/sunday-liverpool-daily-news-20261220/",
-          "date": "2026-12-20"
+          "tag": "Tickets",
+          "title": "£30 tickets for the Palace semi-final first leg",
+          "summary": "Liverpool cut adult prices for the Carabao Cup semi-final first leg at Anfield. Sales open the week of 4 Jan. Monaco are reportedly ready to sell Lamine Camara (unconfirmed).",
+          "source": "The False 9",
+          "url": "https://thefalse9.com/2026/12/liverpool-news-today-22-december-2026.html",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -124,6 +124,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Transfer",
+          "title": "Gyamfi loaned back to Egersunds for 2027",
+          "summary": "The striker goes back to the Norwegian club for the whole of 2027, with a buy option reported at just under DKK 4m. AGF paid around DKK 9m to Hobro for him.",
+          "source": "PLbold",
+          "url": "https://plbold.dk/nyhed/breaking-agf-bekraefter-spillerexit",
+          "date": "2026-12-22"
+        },
         {
           "tag": "Club",
           "title": "Winter plan: back on 7 Jan, Faro camp, Viborg test",
@@ -139,36 +147,28 @@
           "source": "TV 2 Sport",
           "url": "https://sport.tv2.dk/fodbold/2026-12-17-hvem-kan-de-danske-hold-moede-her-er-overblikket",
           "date": "2026-12-17"
-        },
-        {
-          "tag": "Europe",
-          "title": "AGF draw in Andorra, finish 18th in the league phase",
-          "summary": "A 0–0 at Inter d'Escaldes in the final Conference League league-phase game. Jesper Hansen, Tingager, Yakob and Serra were out injured. Poulsen hopes to avoid Danish clubs in the next draw.",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/deler-i-arets-sidste-kamp",
-          "date": "2026-12-17"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "Politics is a strong and slow boring of hard boards.",
-      "author": "Max Weber",
-      "source_work": "Politics as a Vocation, 1919",
-      "apply": "Getting ISO 19650 adopted across Leighton is board-boring, not a launch. Plan for 18 months of steady pressure."
+      "quote": "All things excellent are as difficult as they are rare.",
+      "author": "Baruch Spinoza",
+      "source_work": "Ethics, Part V, final scholium",
+      "apply": "A truly coordinated, as-built-accurate model is rare because it is hard. Budget the effort honestly in the next tender."
     },
     {
-      "quote": "If I have seen further it is by standing on the shoulders of giants.",
-      "author": "Isaac Newton",
-      "source_work": "Letter to Robert Hooke, 1675",
-      "apply": "Start from the best BEP and family library in the group, not a blank page. Credit whoever built it."
+      "quote": "Attention is the rarest and purest form of generosity.",
+      "author": "Simone Weil",
+      "source_work": "Letter to Joë Bousquet, 1942",
+      "apply": "Give your coordinators 20 minutes this week with phone down and laptop shut. Just listen to what slows them down."
     },
     {
-      "quote": "Let us calculate, without further ado, to see who is right.",
-      "author": "Gottfried Wilhelm Leibniz",
-      "source_work": "The Art of Discovery, 1685",
-      "apply": "Settle the next 'model vs drawing' argument with data: run the comparison and show the numbers."
+      "quote": "If it is not right, do not do it; if it is not true, do not say it.",
+      "author": "Marcus Aurelius",
+      "source_work": "Meditations, XII.17",
+      "apply": "If the model isn't verified, don't sign the progress report that says it is."
     }
   ]
 }
