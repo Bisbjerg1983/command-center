@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:55:00Z",
+  "generated_at": "2026-12-23T22:55:00Z",
   "bim": [
     {
       "category": "Policy",
@@ -82,6 +82,22 @@
       },
       "news": [
         {
+          "tag": "Injury",
+          "title": "Van Dijk hasn't trained, but is 'not far away'",
+          "summary": "Iraola stayed coy on Hull. Gravenberch is unlikely but improving. Four players have been ill, including Muñoz, who missed Tuesday's training. Leoni hopes to return at Hull or Villa.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/van-dijk-gravenberch-munoz-more-151900596.html",
+          "date": "2026-12-23"
+        },
+        {
+          "tag": "Opponent",
+          "title": "Hull have a full-back crisis",
+          "summary": "Jakirović is short at full-back; Ryan Giles is doubtful with a calf problem. Liverpool.com counts seven Hull absentees.",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-facing-injury-crisis-liverpool-35095282",
+          "date": "2026-12-23"
+        },
+        {
           "tag": "Result",
           "title": "Gakpo double sinks Spurs; Liverpool up to 3rd",
           "summary": "Gakpo scored at 37' and headed the winner at 83' after Maddison's 55' equaliser. Liverpool have 29 points, five behind leaders Arsenal. Spurs have gone 16 league games without a win at Anfield.",
@@ -96,22 +112,6 @@
           "source": "Dragon Football",
           "url": "https://dragonfootball.co.uk/premier-league/premier-league-boxing-day-fixtures-2026-tv-kick-off-times/",
           "date": "2026-12-19"
-        },
-        {
-          "tag": "Team news",
-          "title": "Iraola targets Boxing Day return for Van Dijk",
-          "summary": "Iraola hopes the captain is back at Hull after three games out with a knee problem, but hasn't guaranteed it. With Araujo suspended, it matters. Gravenberch is still out.",
-          "source": "Sports Calendar",
-          "url": "https://sportscalendar.io/article/172932",
-          "date": "2026-12-21"
-        },
-        {
-          "tag": "Tickets",
-          "title": "£30 tickets for the Palace semi-final first leg",
-          "summary": "Liverpool cut adult prices for the Carabao Cup semi-final first leg at Anfield. Sales open the week of 4 Jan. Monaco are reportedly ready to sell Lamine Camara (unconfirmed).",
-          "source": "The False 9",
-          "url": "https://thefalse9.com/2026/12/liverpool-news-today-22-december-2026.html",
-          "date": "2026-12-22"
         }
       ]
     },
@@ -124,6 +124,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Club",
+          "title": "Anders Fedder Kristensen made permanent women's head coach",
+          "summary": "The interim coach gets the job permanently. The women's team returns from the Christmas break on 8 Jan.",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder/2026/december/ny-cheftraener-for-agf-kvindefodbold-pa-plads",
+          "date": "2026-12-23"
+        },
         {
           "tag": "Transfer",
           "title": "Gyamfi loaned back to Egersunds for 2027",
@@ -139,36 +147,28 @@
           "source": "AGF",
           "url": "https://agf.dk/nyheder/2026/december/sadan-starter-det-nye-ar-i-agf",
           "date": "2026-12-17"
-        },
-        {
-          "tag": "Europe",
-          "title": "Brann or Craiova likely in the Conference League play-off",
-          "summary": "As 18th in the league phase, AGF are unseeded and are likely to face SK Brann or Universitatea Craiova. AGF are at home first on 18 Feb, then away on 25 Feb 2027. The draw is reported for 15 Jan (unconfirmed).",
-          "source": "TV 2 Sport",
-          "url": "https://sport.tv2.dk/fodbold/2026-12-17-hvem-kan-de-danske-hold-moede-her-er-overblikket",
-          "date": "2026-12-17"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "All things excellent are as difficult as they are rare.",
-      "author": "Baruch Spinoza",
-      "source_work": "Ethics, Part V, final scholium",
-      "apply": "A truly coordinated, as-built-accurate model is rare because it is hard. Budget the effort honestly in the next tender."
+      "quote": "It is impossible for a man to learn what he thinks he already knows.",
+      "author": "Epictetus",
+      "source_work": "Discourses, II.17",
+      "apply": "Sit in on a junior's AI-assisted modelling session. Assume you'll learn something."
     },
     {
-      "quote": "Attention is the rarest and purest form of generosity.",
-      "author": "Simone Weil",
-      "source_work": "Letter to Joë Bousquet, 1942",
-      "apply": "Give your coordinators 20 minutes this week with phone down and laptop shut. Just listen to what slows them down."
+      "quote": "For the things we have to learn before we can do them, we learn by doing them.",
+      "author": "Aristotle",
+      "source_work": "Nicomachean Ethics, II.1",
+      "apply": "No more AI webinars: give one coordinator a real model and a week to automate one check."
     },
     {
-      "quote": "If it is not right, do not do it; if it is not true, do not say it.",
-      "author": "Marcus Aurelius",
-      "source_work": "Meditations, XII.17",
-      "apply": "If the model isn't verified, don't sign the progress report that says it is."
+      "quote": "I have made this longer than usual because I have not had time to make it shorter.",
+      "author": "Blaise Pascal",
+      "source_work": "Provincial Letters, XVI",
+      "apply": "Spend 10 extra minutes cutting your year-end BIM summary to one page. Leadership will actually read it."
     }
   ]
 }
