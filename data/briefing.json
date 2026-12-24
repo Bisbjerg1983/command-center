@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-23T22:55:00Z",
+  "generated_at": "2026-12-24T22:55:00Z",
   "bim": [
+    {
+      "category": "Industry",
+      "title": "Miter raises $40M after its AI launch; Clayco signs on",
+      "summary": "The construction payments and workforce platform raised another $40M two weeks after launching Miter Intelligence, and added design-build firm Clayco as a customer. Money keeps flowing to back-office AI in construction.",
+      "source": "ENR",
+      "url": "https://enr.com/articles/64620-ai-construction-payment-startup-miter-raises-40m",
+      "date": "2026-12-23"
+    },
     {
       "category": "Policy",
       "title": "Japan weighs mandatory BIM and AI on big public projects",
@@ -56,14 +64,6 @@
       "source": "Investing.com",
       "url": "https://investing.com/news/transcripts/bentley-systems-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073053",
       "date": "2026-12-08"
-    },
-    {
-      "category": "Industry",
-      "title": "Miter Intelligence: AI agent for construction back offices",
-      "summary": "Miter launched an assistant that answers questions and does work from contractors' payroll, HR, time, job-cost and spend data, waiting for approval before changes. Not BIM, but a sign of where AI lands first in contractor operations.",
-      "source": "PR Newswire",
-      "url": "https://prnewswire.com/news-releases/miter-launches-miter-intelligence-ai-that-does-real-work-for-construction-back-offices-302961463.html",
-      "date": "2026-12-09"
     }
   ],
   "football": {
@@ -82,11 +82,11 @@
       },
       "news": [
         {
-          "tag": "Injury",
-          "title": "Van Dijk hasn't trained, but is 'not far away'",
-          "summary": "Iraola stayed coy on Hull. Gravenberch is unlikely but improving. Four players have been ill, including Muñoz, who missed Tuesday's training. Leoni hopes to return at Hull or Villa.",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/van-dijk-gravenberch-munoz-more-151900596.html",
+          "tag": "Team news",
+          "title": "Van Dijk still not in team training; Gomez–Jacquet likely",
+          "summary": "Van Dijk has played 45-, 60- and 90-minute stints with the U21s but hasn't trained with the squad. With Araujo suspended, Gomez and Jacquet would partner. Bradley, Ekitike and Endo are out; Gravenberch is unlikely. Araujo, Muñoz, Jacquet and Szoboszlai have all been ill.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league",
           "date": "2026-12-23"
         },
         {
@@ -126,6 +126,14 @@
       "news": [
         {
           "tag": "Club",
+          "title": "AGF mourns Erik Solér",
+          "summary": "The club published a memorial for Erik Solér on 24 Dec.",
+          "source": "AGF",
+          "url": "https://agf.dk/",
+          "date": "2026-12-24"
+        },
+        {
+          "tag": "Club",
           "title": "Anders Fedder Kristensen made permanent women's head coach",
           "summary": "The interim coach gets the job permanently. The women's team returns from the Christmas break on 8 Jan.",
           "source": "AGF",
@@ -139,36 +147,28 @@
           "source": "PLbold",
           "url": "https://plbold.dk/nyhed/breaking-agf-bekraefter-spillerexit",
           "date": "2026-12-22"
-        },
-        {
-          "tag": "Club",
-          "title": "Winter plan: back on 7 Jan, Faro camp, Viborg test",
-          "summary": "Training resumes 7 Jan. Friendlies v Viborg (16 Jan, 12:00) and AC Horsens (23 Jan). Training camp in Faro, Portugal, 26 Jan–6 Feb.",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/sadan-starter-det-nye-ar-i-agf",
-          "date": "2026-12-17"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "It is impossible for a man to learn what he thinks he already knows.",
-      "author": "Epictetus",
-      "source_work": "Discourses, II.17",
-      "apply": "Sit in on a junior's AI-assisted modelling session. Assume you'll learn something."
+      "quote": "Nothing can be created out of nothing.",
+      "author": "Lucretius",
+      "source_work": "De Rerum Natura, I.155",
+      "apply": "An AI agent can't produce a good model from bad inputs. Fix the survey and design data first."
     },
     {
-      "quote": "For the things we have to learn before we can do them, we learn by doing them.",
-      "author": "Aristotle",
-      "source_work": "Nicomachean Ethics, II.1",
-      "apply": "No more AI webinars: give one coordinator a real model and a week to automate one check."
+      "quote": "Nothing is given so freely as advice.",
+      "author": "François de La Rochefoucauld",
+      "source_work": "Maxims, 110",
+      "apply": "Weigh vendor AI pitches by what they've delivered on a live job, not what they promise."
     },
     {
-      "quote": "I have made this longer than usual because I have not had time to make it shorter.",
-      "author": "Blaise Pascal",
-      "source_work": "Provincial Letters, XVI",
-      "apply": "Spend 10 extra minutes cutting your year-end BIM summary to one page. Leadership will actually read it."
+      "quote": "A wise man gets more use from his enemies than a fool from his friends.",
+      "author": "Baltasar Gracián",
+      "source_work": "The Art of Worldly Wisdom, 84",
+      "apply": "The subcontractor who complains loudest about your BIM requirements is showing you exactly where they're unclear."
     }
   ]
 }
