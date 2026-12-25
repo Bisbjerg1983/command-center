@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:55:00Z",
+  "generated_at": "2026-12-25T22:55:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -83,11 +83,11 @@
       "news": [
         {
           "tag": "Team news",
-          "title": "Van Dijk still not in team training; Gomez–Jacquet likely",
-          "summary": "Van Dijk has played 45-, 60- and 90-minute stints with the U21s but hasn't trained with the squad. With Araujo suspended, Gomez and Jacquet would partner. Bradley, Ekitike and Endo are out; Gravenberch is unlikely. Araujo, Muñoz, Jacquet and Szoboszlai have all been ill.",
+          "title": "Van Dijk still doubtful for Hull tonight",
+          "summary": "The club's Christmas Eve update didn't clear him. Gomez and Jacquet are likely if he's out; Araujo is suspended. Gravenberch (heel), Bradley, Ekitike and Endo are out. Hull are without captain Coyle. Kick-off is 17:30 UK, 01:30 HKT Sunday.",
           "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-hull-city-premier-league",
-          "date": "2026-12-23"
+          "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
+          "date": "2026-12-25"
         },
         {
           "tag": "Opponent",
@@ -126,19 +126,19 @@
       "news": [
         {
           "tag": "Club",
-          "title": "AGF mourns Erik Solér",
-          "summary": "The club published a memorial for Erik Solér on 24 Dec.",
-          "source": "AGF",
-          "url": "https://agf.dk/",
+          "title": "Former AGF player Erik Solér dies, aged 64",
+          "summary": "The former Norway international, who played for AGF in 1987–88, died on Christmas Eve after a long illness. AGF published a memorial.",
+          "source": "nyheder.dk",
+          "url": "https://www.nyheder.dk/nyheder/tidligere-agf-spiller-pludselig-dod/2567316",
           "date": "2026-12-24"
         },
         {
-          "tag": "Club",
-          "title": "Anders Fedder Kristensen made permanent women's head coach",
-          "summary": "The interim coach gets the job permanently. The women's team returns from the Christmas break on 8 Jan.",
-          "source": "AGF",
-          "url": "https://agf.dk/nyheder/2026/december/ny-cheftraener-for-agf-kvindefodbold-pa-plads",
-          "date": "2026-12-23"
+          "tag": "Table",
+          "title": "AGF top of the Superliga at Christmas",
+          "summary": "Fyens Stiftstidende: 'surprise goes hand in hand with pride' as AGF lead the table over the winter break.",
+          "source": "Fyens Stiftstidende",
+          "url": "https://fyens.dk/sport/agf-holder-jul-paa-foerstepladsen-overraskelse-gaar-haand-i-haand-med-stolthed",
+          "date": "2026-12-24"
         },
         {
           "tag": "Transfer",
@@ -153,22 +153,22 @@
   },
   "think": [
     {
-      "quote": "Nothing can be created out of nothing.",
-      "author": "Lucretius",
-      "source_work": "De Rerum Natura, I.155",
-      "apply": "An AI agent can't produce a good model from bad inputs. Fix the survey and design data first."
+      "quote": "Do not be desirous to have things done quickly. Desire to have things done quickly prevents their being done thoroughly.",
+      "author": "Confucius",
+      "source_work": "Analects, XIII.17",
+      "apply": "Don't rush the federated model to hit the January deadline. Agree a realistic issue date now."
     },
     {
-      "quote": "Nothing is given so freely as advice.",
-      "author": "François de La Rochefoucauld",
-      "source_work": "Maxims, 110",
-      "apply": "Weigh vendor AI pitches by what they've delivered on a live job, not what they promise."
+      "quote": "The victorious strategist only seeks battle after the victory has been won.",
+      "author": "Sun Tzu",
+      "source_work": "The Art of War, IV (Giles translation)",
+      "apply": "Win the coordination fight in pre-construction. Site is too late to discover the clash."
     },
     {
-      "quote": "A wise man gets more use from his enemies than a fool from his friends.",
-      "author": "Baltasar Gracián",
-      "source_work": "The Art of Worldly Wisdom, 84",
-      "apply": "The subcontractor who complains loudest about your BIM requirements is showing you exactly where they're unclear."
+      "quote": "Character is destiny.",
+      "author": "Heraclitus",
+      "source_work": "Fragment B119",
+      "apply": "A team's modelling habits become the project's outcome. Fix the habits, not just the model."
     }
   ]
 }
