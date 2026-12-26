@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:55:00Z",
+  "generated_at": "2026-12-26T22:55:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -69,49 +69,41 @@
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "Tottenham Hotspur (H)",
-        "score": "2–1 W",
+        "opponent": "Hull City (A)",
+        "score": "1–1 D",
         "competition": "Premier League",
-        "date": "2026-12-19"
+        "date": "2026-12-26"
       },
       "next": {
-        "opponent": "Hull City (A)",
-        "kickoff_utc": "2026-12-26T17:30:00Z",
+        "opponent": "Aston Villa (A)",
+        "kickoff_utc": "2026-12-30T20:15:00Z",
         "competition": "Premier League",
         "venue": "Away"
       },
       "news": [
         {
-          "tag": "Team news",
-          "title": "Van Dijk still doubtful for Hull tonight",
-          "summary": "The club's Christmas Eve update didn't clear him. Gomez and Jacquet are likely if he's out; Araujo is suspended. Gravenberch (heel), Bradley, Ekitike and Endo are out. Hull are without captain Coyle. Kick-off is 17:30 UK, 01:30 HKT Sunday.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/hull-city-v-liverpool-team-news-boxing-day",
-          "date": "2026-12-25"
-        },
-        {
-          "tag": "Opponent",
-          "title": "Hull have a full-back crisis",
-          "summary": "Jakirović is short at full-back; Ryan Giles is doubtful with a calf problem. Liverpool.com counts seven Hull absentees.",
-          "source": "Liverpool.com",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/hull-facing-injury-crisis-liverpool-35095282",
-          "date": "2026-12-23"
-        },
-        {
           "tag": "Result",
-          "title": "Gakpo double sinks Spurs; Liverpool up to 3rd",
-          "summary": "Gakpo scored at 37' and headed the winner at 83' after Maddison's 55' equaliser. Liverpool have 29 points, five behind leaders Arsenal. Spurs have gone 16 league games without a win at Anfield.",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
-          "date": "2026-12-19"
+          "title": "Held 1–1 at Hull; Boxing Day run ends",
+          "summary": "Mac Allister headed in from a corner (45+1'), then John Egan equalised on the hour after a defensive lapse. Liverpool should have been further ahead at half-time. Van Dijk, Gakpo and Barcola were missing through injury and illness. The gap to leaders Arsenal is reported as 11 points.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
+          "date": "2026-12-26"
         },
         {
-          "tag": "Fixtures",
-          "title": "Boxing Day at Hull, then Villa away",
-          "summary": "Hull City (A) on Sat 26 Dec at 17:30 UK, which is 01:30 HKT Sunday. Aston Villa (A) on Wed 30 Dec at 20:15 UK, 04:15 HKT Thursday.",
+          "tag": "Fixture",
+          "title": "Aston Villa away on Wednesday",
+          "summary": "Wed 30 Dec at 20:15 UK, which is 04:15 HKT Thursday.",
           "source": "Dragon Football",
           "url": "https://dragonfootball.co.uk/premier-league/premier-league-boxing-day-fixtures-2026-tv-kick-off-times/",
-          "date": "2026-12-19"
+          "date": "2026-12-26"
+        },
+        {
+          "tag": "Ratings",
+          "title": "Player ratings: one 4/10 after the Hull draw",
+          "summary": "Yahoo's player ratings from the MKM Stadium.",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/player-ratings-one-4-10-195000177.html",
+          "date": "2026-12-26"
         }
       ]
     },
@@ -133,12 +125,12 @@
           "date": "2026-12-24"
         },
         {
-          "tag": "Table",
-          "title": "AGF top of the Superliga at Christmas",
-          "summary": "Fyens Stiftstidende: 'surprise goes hand in hand with pride' as AGF lead the table over the winter break.",
-          "source": "Fyens Stiftstidende",
-          "url": "https://fyens.dk/sport/agf-holder-jul-paa-foerstepladsen-overraskelse-gaar-haand-i-haand-med-stolthed",
-          "date": "2026-12-24"
+          "tag": "Correction",
+          "title": "Correction: AGF are not top at Christmas",
+          "summary": "Yesterday's 'top of the Superliga' item came from last season's coverage (2025/26, when AGF led at the winter break and went on to win the title). This season's table snapshots conflict, putting AGF somewhere between 6th and 8th, with FC Midtjylland leading. The league resumes on 21 Feb 2027.",
+          "source": "Sportportalen",
+          "url": "https://sportportalen.dk/superligaen-2026-27",
+          "date": "2026-12-26"
         },
         {
           "tag": "Transfer",
@@ -153,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "Do not be desirous to have things done quickly. Desire to have things done quickly prevents their being done thoroughly.",
-      "author": "Confucius",
-      "source_work": "Analects, XIII.17",
-      "apply": "Don't rush the federated model to hit the January deadline. Agree a realistic issue date now."
+      "quote": "He who has a why to live can bear almost any how.",
+      "author": "Friedrich Nietzsche",
+      "source_work": "Twilight of the Idols, Maxims 12",
+      "apply": "When you push for more modelling effort, tell the team why: the RFI count it cuts on site. People carry a load they understand."
     },
     {
-      "quote": "The victorious strategist only seeks battle after the victory has been won.",
-      "author": "Sun Tzu",
-      "source_work": "The Art of War, IV (Giles translation)",
-      "apply": "Win the coordination fight in pre-construction. Site is too late to discover the clash."
+      "quote": "Have the courage to use your own understanding.",
+      "author": "Immanuel Kant",
+      "source_work": "What Is Enlightenment?, 1784",
+      "apply": "When the AI output and your engineering judgment disagree, check it. Don't defer to the tool by default."
     },
     {
-      "quote": "Character is destiny.",
-      "author": "Heraclitus",
-      "source_work": "Fragment B119",
-      "apply": "A team's modelling habits become the project's outcome. Fix the habits, not just the model."
+      "quote": "When the best leader's work is done, the people say: we did it ourselves.",
+      "author": "Laozi",
+      "source_work": "Tao Te Ching, ch. 17 (common translation)",
+      "apply": "Measure your BIM rollout by how little the project teams need you in month six."
     }
   ]
 }
