@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-26T22:55:00Z",
+  "generated_at": "2026-12-27T22:55:00Z",
   "bim": [
+    {
+      "category": "Industry",
+      "title": "2026 in review: the year AI stopped being a side project",
+      "summary": "Bricks & Bytes' seven themes of 2026 include AECOM reportedly paying $390M for AI start-up Consigli, and a hyperscaler asking contractors for the same work next year at 20% less. That's the cost pressure AI is now expected to absorb.",
+      "source": "Bricks & Bytes",
+      "url": "https://bricks-bytes.com/blog/construction-2026-year-in-review-seven-themes/",
+      "date": "2026-12"
+    },
     {
       "category": "Industry",
       "title": "Miter raises $40M after its AI launch; Clayco signs on",
@@ -56,14 +64,6 @@
       "source": "ENGtechnica",
       "url": "https://engtechnica.com/nemetschek-moves-toward-a-unified-bim-ecosystem/",
       "date": "2026-12-11"
-    },
-    {
-      "category": "Industry",
-      "title": "Bentley: AI productivity named one of three growth bets",
-      "summary": "At the Nasdaq London investor conference, Bentley's CEO pointed to resources, asset analytics and AI-driven productivity, and said Q3 ARR growth accelerated to 13%.",
-      "source": "Investing.com",
-      "url": "https://investing.com/news/transcripts/bentley-systems-at-55th-annual-nasdaq-london-investor-conference-ai-push-93CH-5073053",
-      "date": "2026-12-08"
     }
   ],
   "football": {
@@ -88,6 +88,14 @@
           "source": "Liverpool FC",
           "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
           "date": "2026-12-26"
+        },
+        {
+          "tag": "Team news",
+          "title": "Kerkez suspended for Villa; Araujo back",
+          "summary": "Kerkez has five yellows, so Tsimikas is likely to start. Araujo returns from suspension. Iraola criticised referee Darren England over the Gomez incident and Hull's equaliser. Lose at Villa and Villa leapfrog Liverpool.",
+          "source": "Dave Sport",
+          "url": "https://dave.sport/news/liverpool-news-iraola-referee-gomez-kerkez-suspended-aston-villa/",
+          "date": "2026-12-27"
         },
         {
           "tag": "Fixture",
@@ -145,22 +153,22 @@
   },
   "think": [
     {
-      "quote": "He who has a why to live can bear almost any how.",
-      "author": "Friedrich Nietzsche",
-      "source_work": "Twilight of the Idols, Maxims 12",
-      "apply": "When you push for more modelling effort, tell the team why: the RFI count it cuts on site. People carry a load they understand."
+      "quote": "While we are postponing, life speeds by.",
+      "author": "Seneca",
+      "source_work": "Letters to Lucilius, 1.3",
+      "apply": "The 'we'll fix naming conventions next project' list is a year old. Pick one item and close it before New Year."
     },
     {
-      "quote": "Have the courage to use your own understanding.",
-      "author": "Immanuel Kant",
-      "source_work": "What Is Enlightenment?, 1784",
-      "apply": "When the AI output and your engineering judgment disagree, check it. Don't defer to the tool by default."
+      "quote": "If a man will begin with certainties, he shall end in doubts; but if he will be content to begin with doubts, he shall end in certainties.",
+      "author": "Francis Bacon",
+      "source_work": "The Advancement of Learning, I.v.8",
+      "apply": "Start the 2027 AI pilot by writing down what you're not sure it can do. Then test exactly that."
     },
     {
-      "quote": "When the best leader's work is done, the people say: we did it ourselves.",
-      "author": "Laozi",
-      "source_work": "Tao Te Ching, ch. 17 (common translation)",
-      "apply": "Measure your BIM rollout by how little the project teams need you in month six."
+      "quote": "The limits of my language mean the limits of my world.",
+      "author": "Ludwig Wittgenstein",
+      "source_work": "Tractatus Logico-Philosophicus, 5.6",
+      "apply": "If the classification system has no code for it, the model can't track it. Review the Uniclass coverage for MEP."
     }
   ]
 }
