@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:55:00Z",
+  "generated_at": "2026-12-29T22:55:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -82,20 +82,20 @@
       },
       "news": [
         {
-          "tag": "Preview",
-          "title": "Villa away: Liverpool's last game of 2026",
-          "summary": "Liverpool are 4th on 30 points, two clear of 5th-placed Villa. Iraola has never beaten Emery in eight meetings (three draws, five defeats). Kick-off is 20:15 UK Wed, 04:15 HKT Thu.",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50899447/liverpool-vs-aston-villa-team-news-injury-updates",
-          "date": "2026-12-28"
+          "tag": "Team news",
+          "title": "Iraola: 'impossible' to say who is available",
+          "summary": "Illness keeps spreading through the squad. 'Every day a player comes in with a high temperature.' Van Dijk (swollen knee) and Gravenberch are doubts; Kerkez is suspended; Bradley, Endo and Ekitike are out. Wirtz looks set to start. Villa are without Gomes (suspended), Goretzka and Onana.",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/impossible-liverpool-dealt-blow-eve-crucial-aston-villa-clash",
+          "date": "2026-12-29"
         },
         {
-          "tag": "Injury",
-          "title": "Van Dijk's return pushed back; Wirtz, Barcola and Gakpo doubtful",
-          "summary": "Iraola is 'giving more time to the knee'. Kerkez is suspended; Araujo is back. Predicted back four: Gomez, Araujo, Jacquet, Tsimikas.",
-          "source": "SportsJOE",
-          "url": "https://www.sportsjoe.ie/football/virgil-van-dijk-injury-villa-368192",
-          "date": "2026-12-28"
+          "tag": "Preview",
+          "title": "Win or Villa go above Liverpool",
+          "summary": "Liverpool are 4th on 30 points, Villa 5th on 28. Kick-off 20:15 UK Wed, 04:15 HKT Thu.",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026",
+          "date": "2026-12-29"
         },
         {
           "tag": "Result",
@@ -145,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "It is not enough to have a good mind; the main thing is to use it well.",
-      "author": "René Descartes",
-      "source_work": "Discourse on the Method, Part I",
-      "apply": "Your best modeller is wasted on file housekeeping. Move that to a script and put them on coordination."
+      "quote": "Those who make the worst use of their time are the first to complain of its brevity.",
+      "author": "Jean de La Bruyère",
+      "source_work": "Les Caractères, 'De l'homme'",
+      "apply": "Before saying 'no time for BIM QA' in 2027, audit one week of your calendar. Find the two meetings to kill."
     },
     {
-      "quote": "Custom, then, is the great guide of human life.",
-      "author": "David Hume",
-      "source_work": "An Enquiry Concerning Human Understanding, §5",
-      "apply": "People follow habits, not BEPs. Put the standard into the template so the habit is the standard."
+      "quote": "People demand freedom of speech as a compensation for the freedom of thought which they seldom use.",
+      "author": "Søren Kierkegaard",
+      "source_work": "Either/Or, Diapsalmata",
+      "apply": "In the year-end review, ask each coordinator for one idea they've thought through, not one complaint."
     },
     {
-      "quote": "The actions of men are the best interpreters of their thoughts.",
-      "author": "John Locke",
-      "source_work": "An Essay Concerning Human Understanding, I.ii.3",
-      "apply": "Judge subcontractor BIM commitment by model drop quality, not meeting promises."
+      "quote": "The most certain sign of wisdom is cheerfulness.",
+      "author": "Michel de Montaigne",
+      "source_work": "Essays, I.26",
+      "apply": "End the year by thanking the team for one specific coordination win. Morale is a project resource."
     }
   ]
 }
