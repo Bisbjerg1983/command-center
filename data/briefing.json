@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:55:00Z",
+  "generated_at": "2026-12-30T22:55:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -69,41 +69,33 @@
   "football": {
     "liverpool": {
       "last": {
-        "opponent": "Hull City (A)",
-        "score": "1–1 D",
+        "opponent": "Aston Villa (A)",
+        "score": "5–2 W",
         "competition": "Premier League",
-        "date": "2026-12-26"
+        "date": "2026-12-30"
       },
       "next": {
-        "opponent": "Aston Villa (A)",
-        "kickoff_utc": "2026-12-30T20:15:00Z",
+        "opponent": "Coventry City (H)",
+        "kickoff_utc": "2027-01-02T15:00:00Z",
         "competition": "Premier League",
-        "venue": "Away"
+        "venue": "Home"
       },
       "news": [
         {
-          "tag": "Team news",
-          "title": "Iraola: 'impossible' to say who is available",
-          "summary": "Illness keeps spreading through the squad. 'Every day a player comes in with a high temperature.' Van Dijk (swollen knee) and Gravenberch are doubts; Kerkez is suspended; Bradley, Endo and Ekitike are out. Wirtz looks set to start. Villa are without Gomes (suspended), Goretzka and Onana.",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/impossible-liverpool-dealt-blow-eve-crucial-aston-villa-clash",
-          "date": "2026-12-29"
-        },
-        {
-          "tag": "Preview",
-          "title": "Win or Villa go above Liverpool",
-          "summary": "Liverpool are 4th on 30 points, Villa 5th on 28. Kick-off 20:15 UK Wed, 04:15 HKT Thu.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/aston-villa-v-liverpool-team-news-december-2026",
-          "date": "2026-12-29"
-        },
-        {
           "tag": "Result",
-          "title": "Held 1–1 at Hull; Boxing Day run ends",
-          "summary": "Mac Allister headed in from a corner (45+1'), then John Egan equalised on the hour after a defensive lapse. Liverpool should have been further ahead at half-time. Van Dijk, Gakpo and Barcola were missing through injury and illness. The gap to leaders Arsenal is reported as 11 points.",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/match-report-liverpool-held-to-draw-at-hull-city-on-boxing-day",
-          "date": "2026-12-26"
+          "title": "From 2–0 down to 5–2 at Villa Park",
+          "summary": "Torres (21') and a McGinn penalty (26') put Villa 2–0 up, then Mings was sent off before the break. Scorers in the comeback included Mac Allister, Chiesa, Koumas (87') and Wirtz (89'). Liverpool end 2026 in 4th, two points behind 2nd-placed Man City.",
+          "source": "Liverpool.com",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/aston-villa-liverpool-live-updates-35120172",
+          "date": "2026-12-30"
+        },
+        {
+          "tag": "Fixtures",
+          "title": "January: Coventry, Palace twice, United, Everton",
+          "summary": "Coventry (H) on Sat 2 Jan at 15:00 UK, 23:00 HKT. Then Palace (H, PL) on 16 Jan, United (A) on 24 Jan at 16:30 UK, and Everton (H) on 30 Jan at 12:30 UK. The Carabao Cup semi-final first leg v Palace is the week of 11 Jan.",
+          "source": "Jadwal Live",
+          "url": "https://jadwallive.com/en/news/23219",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -116,6 +108,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Women",
+          "title": "AGF women: attacking talent signs first contract",
+          "summary": "The club announced the signing on 30 Dec.",
+          "source": "AGF",
+          "url": "https://agf.dk/nyheder",
+          "date": "2026-12-30"
+        },
         {
           "tag": "Transfers",
           "title": "Young players could be loaned out in January",
@@ -131,36 +131,28 @@
           "source": "nyheder.dk",
           "url": "https://www.nyheder.dk/nyheder/tidligere-agf-spiller-pludselig-dod/2567316",
           "date": "2026-12-24"
-        },
-        {
-          "tag": "Correction",
-          "title": "Correction: AGF are not top at Christmas",
-          "summary": "Yesterday's 'top of the Superliga' item came from last season's coverage (2025/26, when AGF led at the winter break and went on to win the title). This season's table snapshots conflict, putting AGF somewhere between 6th and 8th, with FC Midtjylland leading. The league resumes on 21 Feb 2027.",
-          "source": "Sportportalen",
-          "url": "https://sportportalen.dk/superligaen-2026-27",
-          "date": "2026-12-26"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "Those who make the worst use of their time are the first to complain of its brevity.",
-      "author": "Jean de La Bruyère",
-      "source_work": "Les Caractères, 'De l'homme'",
-      "apply": "Before saying 'no time for BIM QA' in 2027, audit one week of your calendar. Find the two meetings to kill."
+      "quote": "No day without a line.",
+      "author": "Pliny the Elder (of the painter Apelles)",
+      "source_work": "Natural History, XXXV.84",
+      "apply": "For 2027: one small BIM-standards improvement committed every working day. That's 250 by year end."
     },
     {
-      "quote": "People demand freedom of speech as a compensation for the freedom of thought which they seldom use.",
-      "author": "Søren Kierkegaard",
-      "source_work": "Either/Or, Diapsalmata",
-      "apply": "In the year-end review, ask each coordinator for one idea they've thought through, not one complaint."
+      "quote": "Not for ourselves alone are we born.",
+      "author": "Cicero",
+      "source_work": "De Officiis, I.22",
+      "apply": "Share your best Dynamo scripts and templates across the group in January. Hoarding them caps your impact."
     },
     {
-      "quote": "The most certain sign of wisdom is cheerfulness.",
-      "author": "Michel de Montaigne",
-      "source_work": "Essays, I.26",
-      "apply": "End the year by thanking the team for one specific coordination win. Morale is a project resource."
+      "quote": "Science must begin with myths, and with the criticism of myths.",
+      "author": "Karl Popper",
+      "source_work": "Conjectures and Refutations, ch. 1",
+      "apply": "List three things everyone 'knows' about BIM on site. Test one with real project data in Q1."
     }
   ]
 }
