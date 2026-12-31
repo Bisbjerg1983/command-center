@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:55:00Z",
+  "generated_at": "2026-12-31T22:55:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -82,6 +82,14 @@
       },
       "news": [
         {
+          "tag": "Preview",
+          "title": "Coventry at Anfield to start 2027",
+          "summary": "Liverpool are 4th on 33 points; Coventry are 17th on 16 and have conceded 13 in their last five. Van Dijk is still doubtful (knee), so Jacquet and Araujo are expected at centre-back. Muñoz, Gakpo and Barcola are doubts. Sat 2 Jan, 15:00 UK, 23:00 HKT.",
+          "source": "Squawka",
+          "url": "https://www.squawka.com/us/news/premier-league/match-preview-liverpool-vs-coventry-city-02-01-27-premier-league/",
+          "date": "2026-12-31"
+        },
+        {
           "tag": "Result",
           "title": "From 2–0 down to 5–2 at Villa Park",
           "summary": "Torres (21') and a McGinn penalty (26') put Villa 2–0 up, then Mings was sent off before the break. Scorers in the comeback included Mac Allister, Chiesa, Koumas (87') and Wirtz (89'). Liverpool end 2026 in 4th, two points behind 2nd-placed Man City.",
@@ -137,22 +145,22 @@
   },
   "think": [
     {
-      "quote": "No day without a line.",
-      "author": "Pliny the Elder (of the painter Apelles)",
-      "source_work": "Natural History, XXXV.84",
-      "apply": "For 2027: one small BIM-standards improvement committed every working day. That's 250 by year end."
+      "quote": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap.",
+      "author": "Zhuangzi",
+      "source_work": "Zhuangzi, ch. 26 (Watson translation)",
+      "apply": "The model is the trap, the built asset is the fish. In 2027, judge every BIM process by what it delivers on site."
     },
     {
-      "quote": "Not for ourselves alone are we born.",
-      "author": "Cicero",
-      "source_work": "De Officiis, I.22",
-      "apply": "Share your best Dynamo scripts and templates across the group in January. Hoarding them caps your impact."
+      "quote": "I am I and my circumstance.",
+      "author": "José Ortega y Gasset",
+      "source_work": "Meditations on Quixote, 1914",
+      "apply": "A Hong Kong BIM strategy can't copy a UK one. Write your 2027 plan for Leighton's actual projects, clients and regulators."
     },
     {
-      "quote": "Science must begin with myths, and with the criticism of myths.",
-      "author": "Karl Popper",
-      "source_work": "Conjectures and Refutations, ch. 1",
-      "apply": "List three things everyone 'knows' about BIM on site. Test one with real project data in Q1."
+      "quote": "Think like a man of action, act like a man of thought.",
+      "author": "Henri Bergson",
+      "source_work": "Address to the Descartes Congress, 1937",
+      "apply": "Plan the AI pilot with a delivery date, and run it with a hypothesis you can check."
     }
   ]
 }
