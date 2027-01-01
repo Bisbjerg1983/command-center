@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:55:00Z",
+  "generated_at": "2027-01-01T22:55:00Z",
   "bim": [
     {
       "category": "Industry",
@@ -82,6 +82,14 @@
       },
       "news": [
         {
+          "tag": "Injury",
+          "title": "Van Dijk out for Coventry; return aimed at Palace semi",
+          "summary": "Iraola: 'very difficult' for Van Dijk to play. He has missed six games and hasn't trained with the group. Reports point to a return around 13 Jan for the Carabao Cup semi first leg. Barcola had a 'very strong cramp'. Gakpo and Gravenberch could return. Kerkez is available; Leoni is back from his ACL injury.",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/injury-news/news/iraola-expecting-three-returns-and-four-boosts-for-liverpool-coventry_612306.html",
+          "date": "2027-01-01"
+        },
+        {
           "tag": "Preview",
           "title": "Coventry at Anfield to start 2027",
           "summary": "Liverpool are 4th on 33 points; Coventry are 17th on 16 and have conceded 13 in their last five. Van Dijk is still doubtful (knee), so Jacquet and Araujo are expected at centre-back. Muñoz, Gakpo and Barcola are doubts. Sat 2 Jan, 15:00 UK, 23:00 HKT.",
@@ -96,14 +104,6 @@
           "source": "Liverpool.com",
           "url": "https://www.liverpool.com/liverpool-fc-news/features/aston-villa-liverpool-live-updates-35120172",
           "date": "2026-12-30"
-        },
-        {
-          "tag": "Fixtures",
-          "title": "January: Coventry, Palace twice, United, Everton",
-          "summary": "Coventry (H) on Sat 2 Jan at 15:00 UK, 23:00 HKT. Then Palace (H, PL) on 16 Jan, United (A) on 24 Jan at 16:30 UK, and Everton (H) on 30 Jan at 12:30 UK. The Carabao Cup semi-final first leg v Palace is the week of 11 Jan.",
-          "source": "Jadwal Live",
-          "url": "https://jadwallive.com/en/news/23219",
-          "date": "2026-12-30"
         }
       ]
     },
@@ -116,6 +116,14 @@
       },
       "next": null,
       "news": [
+        {
+          "tag": "Transfers",
+          "title": "Poulsen: no busy window, only the 'right player'",
+          "summary": "AGF have areas they want to improve, but will only act for exactly the right profile. The Gyamfi loan to Egersunds carries a €500k buy option.",
+          "source": "PLbold",
+          "url": "https://www.plbold.dk/nyhed/sidste-udkald-for-agf-transfers-jakob-poulsen-vil-kun-have-en-type-spiller-ind/",
+          "date": "2027-01-01"
+        },
         {
           "tag": "Women",
           "title": "AGF women: attacking talent signs first contract",
@@ -131,36 +139,28 @@
           "source": "Campo",
           "url": "https://campo.dk/2026/12/22/farvel-til-aarhus-disse-spillere-kan-vaere-fortid-i-agf-til-januar/",
           "date": "2026-12-22"
-        },
-        {
-          "tag": "Club",
-          "title": "Former AGF player Erik Solér dies, aged 64",
-          "summary": "The former Norway international, who played for AGF in 1987–88, died on Christmas Eve after a long illness. AGF published a memorial.",
-          "source": "nyheder.dk",
-          "url": "https://www.nyheder.dk/nyheder/tidligere-agf-spiller-pludselig-dod/2567316",
-          "date": "2026-12-24"
         }
       ]
     }
   },
   "think": [
     {
-      "quote": "The fish trap exists because of the fish; once you've gotten the fish, you can forget the trap.",
-      "author": "Zhuangzi",
-      "source_work": "Zhuangzi, ch. 26 (Watson translation)",
-      "apply": "The model is the trap, the built asset is the fish. In 2027, judge every BIM process by what it delivers on site."
+      "quote": "The first method for estimating the intelligence of a ruler is to look at the men he has around him.",
+      "author": "Niccolò Machiavelli",
+      "source_work": "The Prince, ch. 22",
+      "apply": "Your 2027 BIM output will be your coordinators' output. Put January's first hour into their development plans."
     },
     {
-      "quote": "I am I and my circumstance.",
-      "author": "José Ortega y Gasset",
-      "source_work": "Meditations on Quixote, 1914",
-      "apply": "A Hong Kong BIM strategy can't copy a UK one. Write your 2027 plan for Leighton's actual projects, clients and regulators."
+      "quote": "The worth of a State, in the long run, is the worth of the individuals composing it.",
+      "author": "John Stuart Mill",
+      "source_work": "On Liberty, ch. 5",
+      "apply": "A great standard with an untrained team is worth little. Budget training alongside the new tools."
     },
     {
-      "quote": "Think like a man of action, act like a man of thought.",
-      "author": "Henri Bergson",
-      "source_work": "Address to the Descartes Congress, 1937",
-      "apply": "Plan the AI pilot with a delivery date, and run it with a hypothesis you can check."
+      "quote": "Every man takes the limits of his own field of vision for the limits of the world.",
+      "author": "Arthur Schopenhauer",
+      "source_work": "Parerga and Paralipomena, 'Psychological Observations'",
+      "apply": "Ask a site engineer and a QS what the model doesn't show them. Their blind spots aren't yours."
     }
   ]
 }
